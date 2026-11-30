@@ -170,14 +170,6 @@
     <string name="pron_letters">Абревіатури, що читаються за літерами</string>
     <string name="pron_as_words">Абревіатури, що читаються як слово</string>
     <string name="pron_save">Зберегти</string>
-    <string name="fetch_title">Перенести книги з комп\'ютера</string>
-    <string name="fetch_help">Із власного сервера Storyteller (st_server), за URL озвучення. Надходять лише готові розділи; застосунок на комп\'ютері залишається без змін.</string>
-    <string name="fetch_loading">Запит до сервера…</string>
-    <string name="fetch_empty">На цьому сервері ще немає готових розділів.</string>
-    <string name="fetch_unsupported">У цьому сервісі немає книг: вони є лише на власному сервері Storyteller (st_server).</string>
-    <string name="fetch_summary">Розділів: %1$d із %2$d · %3$s</string>
-    <string name="fetch_have_it">Уже тут</string>
-    <string name="fetch_bring">Перенести</string>
 
     <string name="job_switch">Перемкнутися</string>
     <string name="job_add_to_line">У чергу</string>
@@ -191,4 +183,23 @@
     <string name="voice_upload_permission">Завантажуйте лише свій голос або голос людини, яка дала вам дозвіл. Не видавайте себе за іншу людину.</string>
     <string name="page_real">Стор. %1$s з %2$d · %3$d %%</string>
     <string name="page_approx">Стор. ≈%1$s з %2$d (приблизно) · %3$d %%</string>
+
+    <string name="share">Поділитися</string>
+    <string name="share_title">Поділитися «%1$s»</string>
+    <string name="share_package">Аудіокнига (.storyteller) · %1$s</string>
+    <string name="share_epub">Книга (EPUB) · %1$s</string>
+    <string name="share_help">Далі виберете WhatsApp, Telegram, пошту… Storyteller відкриє її на комп\'ютері чи іншому телефоні.</string>
+    <string name="share_mail">Пошта зазвичай не приймає більше 25 МБ; WhatsApp і Telegram приймають (до 2 ГБ).</string>
+    <string name="share_too_big">Більше, ніж приймають WhatsApp і Telegram (2 ГБ): надішліть через хмару або кабелем.</string>
+    <string name="share_preparing">Готую «%1$s», щоб поділитися…</string>
+    <string name="share_via">Надіслати через</string>
+    <string name="open_file">Відкрити файл</string>
+    <string name="opening">Відкриваю «%1$s»…</string>
+    <string name="open_copy">«%1$s» уже є у вашій бібліотеці. Додати окремою копією, «%2$s»? Ваша книга лишиться як є.</string>
+    <string name="open_copy_yes">Додати копію</string>
+    <string name="err_pkg_not_package">Цей файл не книга Storyteller (.storyteller) і не EPUB, або він пошкоджений.</string>
+    <string name="err_pkg_newer">Цю книгу збережено новішою версією Storyteller. Оновіть застосунок, щоб відкрити її.</string>
+    <string name="err_pkg_damaged">Надіслана книга пошкоджена або неповна, тому її не відкрито.</string>
+    <string name="err_pkg_too_big">Надіслана книга завелика або зібрана неправильно, тому її не відкрито.</string>
+    <string name="err_pkg_nothing">У цій книзі поки нічим поділитися.</string>
 </resources>

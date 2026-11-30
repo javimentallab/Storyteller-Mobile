@@ -40,6 +40,11 @@ Japanese, Korean, Thai and Hindi.
   are on, the printed book's own when the EPUB carries it, and the text follows the voice again five seconds
   after you scroll.
 - **One job at a time**, with a queue. Switching to another job saves what the first has done.
+- **Share a book by message**: *Share* on a book sends its EPUB or, if it is narrated, a `.storyteller` file
+  with the audio, the synced text and where you were listening, through the app you choose (WhatsApp, Telegram,
+  email…). A `.storyteller` or an EPUB that arrives opens with *Open with…* or *Open a file* in the library, also
+  one from Storyteller on a computer, ready to listen without narrating it again. Nothing goes through a server:
+  the file is the whole book. The format is the desktop app's `docs/share-format.md`.
 
 ## Services
 
@@ -51,7 +56,7 @@ Each job has its own URL, access key and model, in *Models*. Anything with an AP
 | Transcription | `/v1/audio/transcriptions` | Whisper, public or your own |
 | Translation | `/v1/chat/completions` | any chat model, also Ollama and llama.cpp |
 
-Uploading a voice and bringing finished books from the desktop only work with `st_server`.
+Uploading a voice only works with `st_server`.
 
 Models that give word timings (such as `whisper-1`) make better subtitles. With those that only return text,
 the time is shared out by length inside each piece of two minutes.

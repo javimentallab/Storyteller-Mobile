@@ -166,14 +166,6 @@
     <string name="pron_letters">Siglas lidas letra por letra</string>
     <string name="pron_as_words">Siglas lidas como palavra</string>
     <string name="pron_save">Salvar</string>
-    <string name="fetch_title">Trazer livros do computador</string>
-    <string name="fetch_help">Do servidor do próprio Storyteller (st_server), na URL de narração. Só vêm os capítulos concluídos; o app do computador fica como está.</string>
-    <string name="fetch_loading">Perguntando ao servidor…</string>
-    <string name="fetch_empty">Esse servidor ainda não tem capítulos concluídos.</string>
-    <string name="fetch_unsupported">Este serviço não tem livros: só o servidor do próprio Storyteller (st_server) tem.</string>
-    <string name="fetch_summary">%1$d de %2$d capítulos · %3$s</string>
-    <string name="fetch_have_it">Já está aqui</string>
-    <string name="fetch_bring">Trazer</string>
 
     <string name="job_switch">Mudar para este</string>
     <string name="job_add_to_line">Colocar na fila</string>
@@ -187,4 +179,23 @@
     <string name="voice_upload_permission">Envie só a sua própria voz ou uma cujo dono tenha dado permissão. Não a use para se passar por outra pessoa.</string>
     <string name="page_real">Pág. %1$s de %2$d · %3$d %%</string>
     <string name="page_approx">Pág. ≈%1$s de %2$d (aprox.) · %3$d %%</string>
+
+    <string name="share">Compartilhar</string>
+    <string name="share_title">Compartilhar «%1$s»</string>
+    <string name="share_package">Audiolivro (.storyteller) · %1$s</string>
+    <string name="share_epub">Livro (EPUB) · %1$s</string>
+    <string name="share_help">Depois você escolhe WhatsApp, Telegram, e-mail… O Storyteller abre o arquivo no computador ou em outro telefone.</string>
+    <string name="share_mail">Normalmente o e-mail não aceita mais de 25 MB; o WhatsApp e o Telegram aceitam (até 2 GB).</string>
+    <string name="share_too_big">Mais do que o WhatsApp e o Telegram aceitam (2 GB): envie por uma nuvem ou por cabo.</string>
+    <string name="share_preparing">Preparando «%1$s» para compartilhar…</string>
+    <string name="share_via">Enviar com</string>
+    <string name="open_file">Abrir um arquivo</string>
+    <string name="opening">Abrindo «%1$s»…</string>
+    <string name="open_copy">«%1$s» já está na sua biblioteca. Quer que eu adicione como cópia separada, «%2$s»? O que você já tem continua como está.</string>
+    <string name="open_copy_yes">Adicionar a cópia</string>
+    <string name="err_pkg_not_package">Este arquivo não é um livro do Storyteller (.storyteller) nem um EPUB, ou está danificado.</string>
+    <string name="err_pkg_newer">Este livro foi salvo com uma versão mais recente do Storyteller. Atualize o app para abri-lo.</string>
+    <string name="err_pkg_damaged">O livro compartilhado está danificado ou incompleto, por isso não foi aberto.</string>
+    <string name="err_pkg_too_big">O livro compartilhado é grande demais ou está malfeito, por isso não foi aberto.</string>
+    <string name="err_pkg_nothing">Este livro ainda não tem nada para compartilhar.</string>
 </resources>

@@ -167,14 +167,6 @@
     <string name="pron_letters">Acronyms read letter by letter</string>
     <string name="pron_as_words">Acronyms read as a word</string>
     <string name="pron_save">Save</string>
-    <string name="fetch_title">Bring books from the desktop</string>
-    <string name="fetch_help">From Storyteller\'s own server (st_server), at the narration URL. Only finished chapters come; the desktop app stays as it is.</string>
-    <string name="fetch_loading">Asking the server…</string>
-    <string name="fetch_empty">That server has no finished chapters yet.</string>
-    <string name="fetch_unsupported">This service has no books: only Storyteller\'s own server (st_server) does.</string>
-    <string name="fetch_summary">%1$d of %2$d chapters · %3$s</string>
-    <string name="fetch_have_it">Already here</string>
-    <string name="fetch_bring">Bring</string>
 
     <string name="job_switch">Switch to this</string>
     <string name="job_add_to_line">Add to the line</string>
@@ -188,4 +180,23 @@
     <string name="voice_upload_permission">Upload only your own voice, or one whose owner has given you permission. Don\'t use it to pass yourself off as someone else.</string>
     <string name="page_real">Page %1$s of %2$d · %3$d %%</string>
     <string name="page_approx">Page ≈%1$s of %2$d (approx.) · %3$d %%</string>
+
+    <string name="share">Share</string>
+    <string name="share_title">Share “%1$s”</string>
+    <string name="share_package">Audiobook (.storyteller) · %1$s</string>
+    <string name="share_epub">Book (EPUB) · %1$s</string>
+    <string name="share_help">Next you choose WhatsApp, Telegram, email… Storyteller opens it on a computer or on another phone.</string>
+    <string name="share_mail">Email doesn\'t usually take more than 25 MB; WhatsApp and Telegram do (up to 2 GB).</string>
+    <string name="share_too_big">More than WhatsApp and Telegram take (2 GB): send it through a cloud service or a cable.</string>
+    <string name="share_preparing">Getting “%1$s” ready to share…</string>
+    <string name="share_via">Send with</string>
+    <string name="open_file">Open a file</string>
+    <string name="opening">Opening “%1$s”…</string>
+    <string name="open_copy">“%1$s” is already in your library. Add it as a separate copy, “%2$s”? The one you have stays as it is.</string>
+    <string name="open_copy_yes">Add the copy</string>
+    <string name="err_pkg_not_package">This file is not a Storyteller book (.storyteller) or an EPUB, or it is damaged.</string>
+    <string name="err_pkg_newer">This book was saved by a newer version of Storyteller. Update the app to open it.</string>
+    <string name="err_pkg_damaged">The shared book is damaged or incomplete, so it wasn\'t opened.</string>
+    <string name="err_pkg_too_big">The shared book is too big or badly made, so it wasn\'t opened.</string>
+    <string name="err_pkg_nothing">This book has nothing to share yet.</string>
 </resources>

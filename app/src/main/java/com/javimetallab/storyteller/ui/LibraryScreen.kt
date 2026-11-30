@@ -1,5 +1,7 @@
 package com.javimetallab.storyteller.ui
 
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
 import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
@@ -9,10 +11,14 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ExperimentalLayoutApi
 import androidx.compose.foundation.layout.FlowRow
+import androidx.compose.foundation.layout.IntrinsicSize
 import androidx.compose.foundation.layout.PaddingValues
 import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.fillMaxHeight
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.navigationBarsPadding
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.lazy.LazyColumn
@@ -23,6 +29,8 @@ import androidx.compose.material.icons.filled.MoreVert
 import androidx.compose.material.icons.filled.Pause
 import androidx.compose.material.icons.filled.PlayArrow
 import androidx.compose.material.icons.filled.Tune
+import androidx.compose.material3.Button
+import androidx.compose.material3.ButtonDefaults
 import androidx.compose.material3.DropdownMenu
 import androidx.compose.material3.DropdownMenuItem
 import androidx.compose.material3.Icon
@@ -41,8 +49,10 @@ import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.platform.LocalContext
 import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.FontFamily
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.text.style.LineBreak
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
@@ -119,32 +129,63 @@ private fun LibraryMenu(vm: AppViewModel) {
     }
 }
 
+/** The four ways to add something, in a 2×2 grid of boxes of the same size: two lines of text fit in any language. */
 @Composable
 private fun ActionRow(vm: AppViewModel) {
-    TextButton(
-        onClick = { vm.go(Screen.Fetch) },
-        modifier = Modifier.padding(start = 6.dp, top = 4.dp),
-    ) { Text(stringResource(R.string.fetch_title), color = Muted, fontSize = 13.sp) }
-    Row(
-        Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, top = 4.dp),
-        horizontalArrangement = Arrangement.spacedBy(8.dp),
+    // Any file: a .storyteller from WhatsApp or the email often comes as "application/octet-stream". What it is goes by its content.
+    val opener = rememberLauncherForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) vm.openIncoming(uri)
+    }
+    Column(
+        Modifier.fillMaxWidth().padding(start = 14.dp, end = 14.dp, top = 10.dp),
+        verticalArrangement = Arrangement.spacedBy(8.dp),
     ) {
-        PrimaryButton(stringResource(R.string.narrate_epub), modifier = Modifier.weight(1f)) { vm.go(Screen.Narrate) }
-        OutlinedButton(
-            onClick = { vm.go(Screen.Import) },
-            modifier = Modifier.weight(1f),
-            border = BorderStroke(1.dp, Line),
-            shape = RoundedCornerShape(10.dp),
-            contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
-        ) { Text(stringResource(R.string.import_audiobook), color = Ink, maxLines = 2, textAlign = TextAlign.Center, fontSize = 13.sp) }
-        OutlinedButton(
-            onClick = { vm.go(Screen.Translate) },
-            border = BorderStroke(1.dp, Line),
-            shape = RoundedCornerShape(10.dp),
-            contentPadding = PaddingValues(horizontal = 8.dp, vertical = 8.dp),
-        ) { Text(stringResource(R.string.translate), color = Ink, maxLines = 1, fontSize = 13.sp) }
+        ActionPair(
+            { ActionBox(stringResource(R.string.narrate_epub), primary = true, modifier = it) { vm.go(Screen.Narrate) } },
+            { ActionBox(stringResource(R.string.import_audiobook), modifier = it) { vm.go(Screen.Import) } },
+        )
+        ActionPair(
+            { ActionBox(stringResource(R.string.translate), modifier = it) { vm.go(Screen.Translate) } },
+            { ActionBox(stringResource(R.string.open_file), modifier = it) { opener.launch(arrayOf("*/*")) } },
+        )
     }
 }
+
+@Composable
+private fun ActionPair(left: @Composable (Modifier) -> Unit, right: @Composable (Modifier) -> Unit) {
+    Row(Modifier.fillMaxWidth().height(IntrinsicSize.Min), horizontalArrangement = Arrangement.spacedBy(8.dp)) {
+        left(Modifier.weight(1f).fillMaxHeight())
+        right(Modifier.weight(1f).fillMaxHeight())
+    }
+}
+
+@Composable
+private fun ActionBox(text: String, modifier: Modifier = Modifier, primary: Boolean = false, onClick: () -> Unit) {
+    val shape = RoundedCornerShape(10.dp)
+    val padding = PaddingValues(horizontal = 8.dp, vertical = 6.dp)
+    val box = modifier.heightIn(min = ACTION_HEIGHT)
+    val label: @Composable () -> Unit = {
+        Text(
+            text, color = if (primary) OnAccent else Ink, fontSize = 14.sp, fontWeight = FontWeight.SemiBold,
+            maxLines = 2, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center, lineHeight = 18.sp,
+            // Balanced lines, and Japanese and Korean cut between phrases, not inside a word.
+            style = TextStyle(lineBreak = LineBreak.Heading),
+        )
+    }
+    if (primary) {
+        Button(
+            onClick = onClick, modifier = box, shape = shape, contentPadding = padding,
+            colors = ButtonDefaults.buttonColors(containerColor = Accent, contentColor = OnAccent),
+        ) { label() }
+    } else {
+        OutlinedButton(onClick = onClick, modifier = box, shape = shape, contentPadding = padding, border = BorderStroke(1.dp, Line)) {
+            label()
+        }
+    }
+}
+
+/** Two lines of 18 sp plus the padding: every box is as tall as the tallest label can be. */
+private val ACTION_HEIGHT = 50.dp
 
 @OptIn(ExperimentalLayoutApi::class)
 @Composable
@@ -208,6 +249,15 @@ private fun BookCard(vm: AppViewModel, b: BookSummary, active: Boolean) {
                     Icon(Icons.Filled.MoreVert, stringResource(R.string.more_options), tint = Muted)
                 }
                 DropdownMenu(expanded = menu, onDismissRequest = { menu = false }) {
+                    if (b.hasSource || b.chapters > 0) {
+                        DropdownMenuItem(
+                            text = { Text(stringResource(R.string.share)) },
+                            onClick = {
+                                menu = false
+                                vm.askShare(b)
+                            },
+                        )
+                    }
                     if (b.hasSource) {
                         DropdownMenuItem(
                             text = { Text(stringResource(R.string.regenerate)) },

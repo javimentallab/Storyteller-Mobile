@@ -1,8 +1,6 @@
 package com.javimetallab.storyteller
 
 import com.javimetallab.storyteller.engine.Task
-import com.javimetallab.storyteller.engine.FetchBookTask
-import com.javimetallab.storyteller.data.RemoteBook
 import com.javimetallab.storyteller.data.PronStore
 import android.app.Application
 import android.content.Intent
@@ -17,6 +15,7 @@ import com.javimetallab.storyteller.data.Endpoint
 import com.javimetallab.storyteller.data.Library
 import com.javimetallab.storyteller.data.ModelApi
 import com.javimetallab.storyteller.data.ModelException
+import com.javimetallab.storyteller.data.Package
 import com.javimetallab.storyteller.data.Prefs
 import com.javimetallab.storyteller.data.TranslationItem
 import com.javimetallab.storyteller.engine.AudioCodec
@@ -40,6 +39,8 @@ import kotlinx.coroutines.flow.SharedFlow
 import kotlinx.coroutines.flow.StateFlow
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
+import kotlinx.coroutines.sync.Mutex
+import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import org.json.JSONObject
 import java.io.File
@@ -54,7 +55,6 @@ sealed interface Screen {
     data object Translate : Screen
     data object Models : Screen
     data object Pron : Screen
-    data object Fetch : Screen
 
     /** A page inside the app: [title] is a string resource. */
     data class Web(val title: Int, val url: String) : Screen
@@ -276,29 +276,6 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
         }
     }
 
-    /** The books of the user's own server, or why not. */
-    suspend fun remoteBooks(): Pair<List<RemoteBook>?, String?> = withContext(Dispatchers.IO) {
-        val ctx = getApplication<Application>()
-        try {
-            ModelApi(prefs.endpoint(Capability.NARRATION)).books() to null
-        } catch (x: ModelException) {
-            null to if (x.kind == ModelException.Kind.NOT_FOUND) {
-                ctx.getString(R.string.fetch_unsupported)
-            } else {
-                listOfNotNull(ctx.getString(R.string.http_status, x.status), x.detail).joinToString(": ")
-            }
-        } catch (x: IOException) {
-            null to (x.message ?: x.javaClass.simpleName)
-        }
-    }
-
-    fun remoteFolder(b: RemoteBook) = library.remoteFolder(b.id)
-
-    fun fetchBook(b: RemoteBook) {
-        val ctx = getApplication<Application>()
-        Work.submit(ctx, FetchBookTask(ctx, b, library.dir(remoteFolder(b))))
-    }
-
     fun pronTexts(lang: String) = PronStore.texts(PronStore.read(getApplication()), lang).also { tellIfPronBroken() }
 
     private fun tellIfPronBroken() {
@@ -332,7 +309,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
 
     // ---- narrating
     fun pickEpub(uri: Uri) {
-        val picked = describe(uri)
+        val ctx = getApplication<Application>()
+        readEpub(describe(uri)?.name.orEmpty()) { copyToFile(uri, File(ctx.cacheDir, "pending.epub")) }
+    }
+
+    /** An EPUB that arrived from another app, already copied to the cache as pending.epub. */
+    private fun previewEpub(name: String) = readEpub(name) {}
+
+    private fun readEpub(name: String, fill: () -> Unit) {
         val ctx = getApplication<Application>()
         _reading.value = true
         _preview.value = null
@@ -340,14 +324,14 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             try {
                 _preview.value = withContext(Dispatchers.IO) {
                     val tmp = File(ctx.cacheDir, "pending.epub")
-                    copyToFile(uri, tmp)
+                    fill()
                     val book = Epub.read(tmp)
                     val lang = prefs.endpoint(Capability.NARRATION).language
                     val speller = Speller(lang)           // cut as the narration will cut it (numbers written out)
                     val pieces = book.chapters.map { ch -> TextPrep.splitChunks(ch.text, lang, speller::spell).map { it.text } }
-                    val fallback = picked?.name?.substringBeforeLast('.')?.replace('_', ' ').orEmpty()
+                    val fallback = name.substringBeforeLast('.').replace('_', ' ')
                     EpubPreview(
-                        tmp, picked?.name.orEmpty(), book.title.ifBlank { fallback }, book.chapters.size,
+                        tmp, name, book.title.ifBlank { fallback }, book.chapters.size,
                         pieces.sumOf { it.size }, pieces.sumOf { p -> p.sumOf { it.length } },
                     )
                 }
@@ -506,6 +490,195 @@ class AppViewModel(app: Application) : AndroidViewModel(app) {
             } catch (_: Exception) {
                 _notices.tryEmit(Notice.Code("cant_read_file"))
             }
+        }
+    }
+
+    // ---- sharing by message (.storyteller or EPUB) and opening what arrives
+    /** Getting a book ready to send, or opening one that arrived: its bar ([pct] -1 = no measure yet) and Cancel. */
+    data class Transfer(val title: String, val opening: Boolean, val pct: Int = -1)
+
+    /** What can be shared of a book, with sizes; null = that kind isn't there. */
+    data class ShareAsk(val book: BookSummary, val epub: Long?, val pkg: Long?)
+
+    /** A package whose title is already in the library: added as a copy, or not at all. */
+    data class CopyAsk(val file: File, val title: String, val copy: String)
+
+    data class ShareReady(val file: File, val mime: String)
+
+    private val _transfer = MutableStateFlow<Transfer?>(null)
+    val transfer: StateFlow<Transfer?> = _transfer
+    private val _shareAsk = MutableStateFlow<ShareAsk?>(null)
+    val shareAsk: StateFlow<ShareAsk?> = _shareAsk
+    private val _copyAsk = MutableStateFlow<CopyAsk?>(null)
+    val copyAsk: StateFlow<CopyAsk?> = _copyAsk
+    private val _shareReady = MutableStateFlow<ShareReady?>(null)
+    val shareReady: StateFlow<ShareReady?> = _shareReady
+    private val transfers = Mutex()
+    @Volatile private var transferCancelled = false
+
+    fun cancelTransfer() {
+        transferCancelled = true
+    }
+
+    /** One at a time, each with its bar; what arrives while one runs waits its turn. */
+    private fun runTransfer(t: Transfer, block: suspend (progress: (Long, Long) -> Unit, cancelled: () -> Boolean) -> Unit) {
+        viewModelScope.launch {
+            transfers.withLock {
+                transferCancelled = false
+                _transfer.value = t
+                var last = -2
+                val progress = { done: Long, total: Long ->
+                    val pct = if (total > 0) (done * 100 / total).toInt().coerceIn(0, 100) else -1
+                    if (pct != last) {
+                        last = pct
+                        _transfer.value = _transfer.value?.copy(pct = pct)
+                    }
+                }
+                try {
+                    withContext(Dispatchers.IO) { block(progress) { transferCancelled } }
+                } catch (_: Package.Cancelled) {
+                } catch (e: Package.Error) {
+                    _notices.tryEmit(Notice.Code("pkg_" + e.code, e.detail.takeIf { e.code != "newer" }))
+                } catch (_: IOException) {
+                    _notices.tryEmit(Notice.Code("cant_read_file"))
+                } finally {
+                    _transfer.value = null
+                }
+            }
+        }
+    }
+
+    private fun sharedDir() = File(getApplication<Application>().cacheDir, "shared")
+
+    /** «Share» on a book: what it has and how big, to choose from. */
+    fun askShare(b: BookSummary) {
+        viewModelScope.launch {
+            val c = withContext(Dispatchers.IO) { Package.contents(library.dir(b.id)) }
+            if (c.epub == null && c.pkg == null) {
+                _notices.tryEmit(Notice.Code("pkg_nothing"))
+            } else {
+                _shareAsk.value = ShareAsk(b, c.epub, c.pkg)
+            }
+        }
+    }
+
+    fun dismissShare() {
+        _shareAsk.value = null
+    }
+
+    /** Writes the EPUB or the package to the cache, then the system's share sheet takes it (FileProvider). */
+    fun share(b: BookSummary, asPackage: Boolean) {
+        _shareAsk.value = null
+        val ctx = getApplication<Application>()
+        runTransfer(Transfer(b.title, opening = false)) { progress, cancelled ->
+            val dir = sharedDir()
+            dir.deleteRecursively()                       // the last one shared has gone already
+            dir.mkdirs()
+            val book = library.dir(b.id)
+            if (asPackage) {
+                val out = File(dir, Package.safeFileName(b.title, Package.EXTENSION))
+                val mark = prefs.bookmark(b.id)
+                val base = mark?.base ?: mark?.let { m -> library.detail(b.id)?.chapters?.getOrNull(m.cap)?.base }
+                Package.write(
+                    book, b.title, base, mark?.pos ?: 0, "Storyteller Mobile " + BuildConfig.VERSION_NAME, out, progress, cancelled,
+                )
+                _shareReady.value = ShareReady(out, Package.MIME)
+            } else {
+                val out = File(dir, Package.safeFileName(b.title, ".epub"))
+                Package.writeEpub(book, out, progress, cancelled)
+                _shareReady.value = ShareReady(out, "application/epub+zip")
+            }
+        }
+    }
+
+    fun shareLaunched() {
+        _shareReady.value = null
+    }
+
+    /**
+     * A file that arrived («Open with…», «Share with…» from WhatsApp, Telegram, email) or picked in the library.
+     * What it is goes by what is inside, not by its name or type: messaging apps send them as anything.
+     */
+    fun openIncoming(uri: Uri) {
+        val picked = describe(uri)
+        val name = picked?.name.orEmpty()
+        runTransfer(Transfer(name, opening = true)) { progress, cancelled ->
+            val dir = File(getApplication<Application>().cacheDir, "incoming").also { it.mkdirs() }
+            dir.listFiles().orEmpty().forEach { it.delete() }
+            val f = File(dir, "in-" + System.currentTimeMillis())
+            try {
+                val input = getApplication<Application>().contentResolver.openInputStream(uri) ?: throw IOException("can't read")
+                input.use { src ->
+                    f.outputStream().use { out ->
+                        val buf = ByteArray(256 * 1024)
+                        var done = 0L
+                        while (true) {
+                            if (cancelled()) throw Package.Cancelled()
+                            val n = src.read(buf)
+                            if (n < 0) break
+                            out.write(buf, 0, n)
+                            done += n
+                            if (picked != null && picked.size > 0) progress(done, picked.size)
+                        }
+                    }
+                }
+                when (Package.sniff(f)) {
+                    "epub" -> withContext(Dispatchers.Main) {
+                        val pending = File(getApplication<Application>().cacheDir, "pending.epub")
+                        pending.delete()
+                        if (!f.renameTo(pending)) f.copyTo(pending, overwrite = true)
+                        previewEpub(name)
+                        go(Screen.Narrate)
+                    }
+                    "package" -> {
+                        val m = Package.read(f)
+                        val title = m.getString("title").trim()
+                        val taken = library.list().map { it.title }
+                        if (Package.sameTitle(title, taken)) {
+                            _copyAsk.value = CopyAsk(f, title, Package.copyTitle(title, taken))
+                            return@runTransfer                // the file stays until they answer
+                        }
+                        installPackage(f, title, progress, cancelled)
+                    }
+                    // Not a book: a .storyteller says why (a newer format, damaged…), anything else just that.
+                    else -> if (name.endsWith(Package.EXTENSION, true)) Package.read(f) else throw Package.Error("not_package")
+                }
+            } finally {
+                if (_copyAsk.value?.file != f) f.delete()
+            }
+        }
+    }
+
+    /** The answer to [CopyAsk]: the copy goes in under its own title, or the file is dropped. */
+    fun answerCopy(add: Boolean) {
+        val ask = _copyAsk.value ?: return
+        _copyAsk.value = null
+        if (!add) {
+            ask.file.delete()
+            return
+        }
+        runTransfer(Transfer(ask.copy, opening = true)) { progress, cancelled ->
+            try {
+                installPackage(ask.file, ask.copy, progress, cancelled)
+            } finally {
+                ask.file.delete()
+            }
+        }
+    }
+
+    /** Into a new folder, never over a book; it shows in the library only when whole. Then it opens where it was. */
+    private suspend fun installPackage(f: File, title: String, progress: (Long, Long) -> Unit, cancelled: () -> Boolean) {
+        val dir = library.newBook(title)
+        val got = try {
+            Package.install(f, dir, title, progress, cancelled)
+        } catch (e: Throwable) {
+            dir.deleteRecursively()
+            throw e
+        }
+        if (got.placeBase != null) prefs.saveBookmark(dir.name, got.placeIndex, got.placeBase, got.placeMs)
+        withContext(Dispatchers.Main) {
+            refresh()
+            openBook(dir.name, title)
         }
     }
 

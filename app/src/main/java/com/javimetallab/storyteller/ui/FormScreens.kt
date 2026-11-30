@@ -1,6 +1,5 @@
 package com.javimetallab.storyteller.ui
 
-import com.javimetallab.storyteller.data.RemoteBook
 import com.javimetallab.storyteller.data.PronStore
 import com.javimetallab.storyteller.data.Languages
 import androidx.compose.material3.OutlinedTextField
@@ -311,56 +310,6 @@ fun PronScreen(vm: AppViewModel) {
                 PrimaryButton(stringResource(R.string.pron_save), modifier = Modifier.fillMaxWidth().padding(top = 18.dp)) {
                     vm.savePron(lang, PronStore.Texts(words, letters, asWords))
                     vm.back()
-                }
-            }
-        }
-    }
-}
-
-/** Books narrated on the desktop, from the user's own server: its URL is the one for narration. */
-@Composable
-fun FetchScreen(vm: AppViewModel) {
-    var books by remember { mutableStateOf<List<RemoteBook>?>(null) }
-    var failure by remember { mutableStateOf<String?>(null) }
-    var loading by remember { mutableStateOf(true) }
-    val here by vm.books.collectAsStateWithLifecycle()
-    LaunchedEffect(Unit) {
-        val (found, why) = vm.remoteBooks()
-        books = found
-        failure = why
-        loading = false
-    }
-    Column(Modifier.fillMaxSize()) {
-        TopBar(stringResource(R.string.fetch_title), onBack = { vm.back() })
-        Column(Modifier.weight(1f).verticalScroll(rememberScrollState())) {
-            FormColumn {
-                if (NeedsModel(vm, Capability.NARRATION)) return@FormColumn
-                Text(stringResource(R.string.fetch_help), color = Muted, fontSize = 13.sp)
-                if (loading) Text(stringResource(R.string.fetch_loading), color = Muted, modifier = Modifier.padding(top = 12.dp))
-                failure?.let { Text(it, color = Danger, fontSize = 13.sp, modifier = Modifier.padding(top = 12.dp)) }
-                books?.let { list ->
-                    if (list.isEmpty()) Text(stringResource(R.string.fetch_empty), color = Muted, modifier = Modifier.padding(top = 12.dp))
-                    for (b in list) {
-                        val mine = here.firstOrNull { it.id == vm.remoteFolder(b) }
-                        val chapters = b.manifest.length()
-                        Row(Modifier.fillMaxWidth().padding(top = 14.dp), verticalAlignment = Alignment.CenterVertically) {
-                            Column(Modifier.weight(1f).padding(end = 10.dp)) {
-                                Text(b.title, color = Ink, fontWeight = FontWeight.SemiBold)
-                                Text(
-                                    stringResource(R.string.fetch_summary, chapters, b.total, Format.size(b.size)),
-                                    color = Muted, fontSize = 13.sp,
-                                )
-                            }
-                            if (mine != null && mine.done >= chapters) {
-                                Text(stringResource(R.string.fetch_have_it), color = Muted, fontSize = 13.sp)
-                            } else {
-                                PrimaryButton(stringResource(R.string.fetch_bring)) {
-                                    vm.fetchBook(b)
-                                    vm.back()
-                                }
-                            }
-                        }
-                    }
                 }
             }
         }

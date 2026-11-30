@@ -165,14 +165,6 @@
     <string name="pron_letters">Letraz letra irakurtzen diren siglak</string>
     <string name="pron_as_words">Hitz gisa irakurtzen diren siglak</string>
     <string name="pron_save">Gorde</string>
-    <string name="fetch_title">Ekarri liburuak mahaigainetik</string>
-    <string name="fetch_help">Storytellerren zerbitzari propiotik (st_server), narrazioaren URLan. Amaitutako kapituluak bakarrik datoz; mahaigaineko aplikazioa dagoen bezala geratzen da.</string>
-    <string name="fetch_loading">Zerbitzariari galdetzen…</string>
-    <string name="fetch_empty">Zerbitzari horrek oraindik ez du amaitutako kapitulurik.</string>
-    <string name="fetch_unsupported">Zerbitzu honek ez du libururik: Storytellerren zerbitzari propioak (st_server) bakarrik.</string>
-    <string name="fetch_summary">%1$d / %2$d kapitulu · %3$s</string>
-    <string name="fetch_have_it">Baduzu jadanik</string>
-    <string name="fetch_bring">Ekarri</string>
 
     <string name="job_switch">Aldatu honetara</string>
     <string name="job_add_to_line">Jarri ilaran</string>
@@ -186,4 +178,23 @@
     <string name="voice_upload_permission">Igo zure ahotsa bakarrik edo jabeak baimena eman dizun ahots bat. Ez erabili beste norbait zarela sinestarazteko.</string>
     <string name="page_real">Or. %1$s/%2$d · %% %3$d</string>
     <string name="page_approx">Or. ≈%1$s/%2$d (gutxi gorabehera) · %% %3$d</string>
+
+    <string name="share">Partekatu</string>
+    <string name="share_title">Partekatu «%1$s»</string>
+    <string name="share_package">Audioliburua (.storyteller) · %1$s</string>
+    <string name="share_epub">Liburua (EPUB) · %1$s</string>
+    <string name="share_help">Gero WhatsApp, Telegram, posta… aukeratuko duzu. Storytellerrek ordenagailuan edo beste mugikor batean irekitzen du.</string>
+    <string name="share_mail">Postak ez du normalean 25 MB baino gehiago onartzen; WhatsApp-ek eta Telegram-ek bai (2 GB arte).</string>
+    <string name="share_too_big">WhatsApp-ek eta Telegram-ek onartzen dutena baino gehiago (2 GB): bidali hodei baten bidez edo kable batekin.</string>
+    <string name="share_preparing">«%1$s» partekatzeko prestatzen…</string>
+    <string name="share_via">Bidali honekin</string>
+    <string name="open_file">Ireki fitxategi bat</string>
+    <string name="opening">«%1$s» irekitzen…</string>
+    <string name="open_copy">«%1$s» zure liburutegian dago jada. Aparteko kopia gisa gehituko dut, «%2$s»? Daukazuna ez da ukituko.</string>
+    <string name="open_copy_yes">Gehitu kopia</string>
+    <string name="err_pkg_not_package">Fitxategi hau ez da Storyteller liburu bat (.storyteller) ezta EPUB bat ere, edo hondatuta dago.</string>
+    <string name="err_pkg_newer">Liburu hau Storytellerren bertsio berriago batekin gorde zen. Eguneratu aplikazioa irekitzeko.</string>
+    <string name="err_pkg_damaged">Partekatutako liburua hondatuta edo osatu gabe dago; beraz, ez dut ireki.</string>
+    <string name="err_pkg_too_big">Partekatutako liburua handiegia da edo gaizki eginda dago; beraz, ez dut ireki.</string>
+    <string name="err_pkg_nothing">Liburu honek ez du oraindik partekatzeko ezer.</string>
 </resources>

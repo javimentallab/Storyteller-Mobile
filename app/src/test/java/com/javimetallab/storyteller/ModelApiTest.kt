@@ -413,40 +413,6 @@ class ModelApiTest {
         }
     }
 
-    @Test
-    fun theBooksOfTheServerOnlyWithWhatABookMayHave() {
-        answer = {
-            Triple(
-                200,
-                """{"books": [{"id": "un libro", "title": "Un libro", "state": {"total": 5, "complete": false},
-                    "manifest": [{"id": 1, "base": "cap01", "n": 2, "done": true, "file": "../../malo"}, {"id": 2, "base": "../malo", "done": true}],
-                    "files": [{"name": "cap01.mp3", "size": 7}, {"name": "cap01.json", "size": 3}, {"name": "../malo.mp3", "size": 1},
-                              {"name": "source.epub", "size": 2}, {"name": "playback.json", "size": 1}]},
-                   {"id": "vacio", "title": "Nada", "manifest": [{"id": 1, "base": "../x"}], "files": []}]}""",
-                emptyMap(),
-            )
-        }
-        val b = api().books().single()
-        assertEquals("/v1/storyteller/books", requests.single().path)
-        assertEquals(Triple("un libro", "Un libro", 5), Triple(b.id, b.title, b.total))
-        assertEquals(1, b.manifest.length())
-        assertEquals("cap01", b.manifest.getJSONObject(0).getString("base"))
-        assertFalse(b.manifest.getJSONObject(0).has("file"))
-        assertEquals(listOf("cap01.mp3", "cap01.json", "source.epub"), b.files.map { it.name })
-        assertEquals(12L, b.size)
-    }
-
-    @Test
-    fun aFileOfABookArrivesAndSaysHowMuch() {
-        answer = { Triple(200, "contenido", emptyMap()) }
-        val dest = tmp()
-        var last = 0L
-        api().download("un libro", "cap01.mp3", dest) { last = it }
-        assertEquals("/v1/storyteller/books/un%20libro/cap01.mp3", requests.single().path)
-        assertEquals("contenido", dest.readText())
-        assertEquals(9L, last)
-    }
-
     private fun watched(every: Long) =
         ModelApi(Endpoint(url = "http://127.0.0.1:${server.localPort}/v1", key = "k", model = "m"), watchEveryMs = every)
 

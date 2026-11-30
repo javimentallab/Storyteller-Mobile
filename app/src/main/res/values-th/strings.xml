@@ -164,14 +164,6 @@
     <string name="pron_letters">คำย่อที่อ่านทีละตัวอักษร</string>
     <string name="pron_as_words">คำย่อที่อ่านเป็นคำ</string>
     <string name="pron_save">บันทึก</string>
-    <string name="fetch_title">นำหนังสือจากคอมพิวเตอร์</string>
-    <string name="fetch_help">จากเซิร์ฟเวอร์ของ Storyteller เอง (st_server) ที่ URL ของการอ่าน มาเฉพาะบทที่เสร็จแล้ว แอปบนคอมพิวเตอร์ยังคงเดิม</string>
-    <string name="fetch_loading">กำลังถามเซิร์ฟเวอร์…</string>
-    <string name="fetch_empty">เซิร์ฟเวอร์นั้นยังไม่มีบทที่เสร็จแล้ว</string>
-    <string name="fetch_unsupported">บริการนี้ไม่มีหนังสือ มีเฉพาะเซิร์ฟเวอร์ของ Storyteller เอง (st_server)</string>
-    <string name="fetch_summary">%1$d จาก %2$d บท · %3$s</string>
-    <string name="fetch_have_it">มีอยู่แล้ว</string>
-    <string name="fetch_bring">นำมา</string>
 
     <string name="job_switch">สลับมาที่นี่</string>
     <string name="job_add_to_line">เข้าคิว</string>
@@ -185,4 +177,23 @@
     <string name="voice_upload_permission">อัปโหลดเฉพาะเสียงของคุณเอง หรือเสียงที่เจ้าของอนุญาตแล้ว อย่าใช้เพื่อแอบอ้างเป็นผู้อื่น</string>
     <string name="page_real">หน้า %1$s จาก %2$d · %3$d%%</string>
     <string name="page_approx">หน้า ≈%1$s จาก %2$d (โดยประมาณ) · %3$d%%</string>
+
+    <string name="share">แชร์</string>
+    <string name="share_title">แชร์ “%1$s”</string>
+    <string name="share_package">หนังสือเสียง (.storyteller) · %1$s</string>
+    <string name="share_epub">หนังสือ (EPUB) · %1$s</string>
+    <string name="share_help">ขั้นต่อไปเลือก WhatsApp, Telegram, อีเมล… Storyteller เปิดได้บนคอมพิวเตอร์หรือโทรศัพท์เครื่องอื่น</string>
+    <string name="share_mail">อีเมลมักรับไม่เกิน 25 MB แต่ WhatsApp และ Telegram รับได้ (สูงสุด 2 GB)</string>
+    <string name="share_too_big">เกินกว่าที่ WhatsApp และ Telegram รับได้ (2 GB): ส่งผ่านคลาวด์หรือสายเคเบิล</string>
+    <string name="share_preparing">กำลังเตรียม “%1$s” เพื่อแชร์…</string>
+    <string name="share_via">ส่งด้วย</string>
+    <string name="open_file">เปิดไฟล์</string>
+    <string name="opening">กำลังเปิด “%1$s”…</string>
+    <string name="open_copy">“%1$s” มีอยู่ในคลังหนังสือของคุณแล้ว จะเพิ่มเป็นสำเนาแยก “%2$s” ไหม? เล่มที่คุณมีจะคงเดิม</string>
+    <string name="open_copy_yes">เพิ่มสำเนา</string>
+    <string name="err_pkg_not_package">ไฟล์นี้ไม่ใช่หนังสือของ Storyteller (.storyteller) และไม่ใช่ EPUB หรือไฟล์เสียหาย</string>
+    <string name="err_pkg_newer">หนังสือเล่มนี้บันทึกด้วย Storyteller รุ่นที่ใหม่กว่า อัปเดตแอปก่อนจึงจะเปิดได้</string>
+    <string name="err_pkg_damaged">หนังสือที่แชร์มาเสียหายหรือไม่ครบ จึงไม่ได้เปิด</string>
+    <string name="err_pkg_too_big">หนังสือที่แชร์มาใหญ่เกินไปหรือสร้างไม่ถูกต้อง จึงไม่ได้เปิด</string>
+    <string name="err_pkg_nothing">หนังสือเล่มนี้ยังไม่มีอะไรให้แชร์</string>
 </resources>

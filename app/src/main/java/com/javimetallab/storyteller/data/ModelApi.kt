@@ -32,14 +32,6 @@ data class Word(val start: Double, val end: Double, val text: String)
 
 data class Transcript(val text: String, val segments: List<Segment>, val words: List<Word> = emptyList())
 
-/** A book on the user's own server, st_server: only its finished chapters. */
-data class RemoteBook(val id: String, val title: String, val manifest: JSONArray, val state: JSONObject, val files: List<RemoteFile>) {
-    val size get() = files.sumOf { it.size }
-    val total get() = state.optInt("total", manifest.length())
-}
-
-data class RemoteFile(val name: String, val size: Long)
-
 /**
  * Client of the de facto standard API that OpenAI, Groq, Ollama, llama.cpp, Whisper servers and
  * many others speak. All calls block: use them from a background thread.
@@ -208,30 +200,6 @@ class ModelApi(private val endpoint: Endpoint, private val watchEveryMs: Long = 
         }
     }
 
-    /** The books of the user's own server. Other services answer 404. */
-    fun books(): List<RemoteBook> = parseBooks(getJson("/storyteller/books").optJSONArray("books"))
-
-    /** One file of one of those books, reporting how much has arrived. */
-    fun download(book: String, name: String, dest: File, onBytes: (Long) -> Unit = {}) {
-        val c = connect("/storyteller/books/${encode(book)}/${encode(name)}", "GET", 120_000)
-        use(c) {
-            if (c.responseCode !in 200..299) throw failure(c)
-            c.inputStream.use { input ->
-                FileOutputStream(dest).use { out ->
-                    val buffer = ByteArray(256 * 1024)
-                    var got = 0L
-                    while (true) {
-                        val n = input.read(buffer)
-                        if (n < 0) break
-                        out.write(buffer, 0, n)
-                        got += n
-                        onBytes(got)
-                    }
-                }
-            }
-        }
-    }
-
     /** Which of [ASKS] this service answered: the rest of the book doesn't upload each piece again. */
     @Volatile private var ask = 0
 
@@ -318,35 +286,7 @@ class ModelApi(private val endpoint: Endpoint, private val watchEveryMs: Long = 
         private const val WATCH_CONNECT_MS = 10_000
         private const val LONG_CALL_MS = 300_000     // transcribing and translating
 
-        private val BOOK_FILE = Regex("cap\\d{2,3}\\.(?:mp3|m4a|json)|source\\.epub")
-        private val CHAPTER_BASE = Regex("cap\\d{2,3}")
-
         private fun encode(s: String) = URLEncoder.encode(s, "UTF-8").replace("+", "%20")
-
-        /** What a server says becomes file names on the phone: only what a book is allowed to have. */
-        fun parseBooks(a: JSONArray?): List<RemoteBook> {
-            if (a == null) return emptyList()
-            return (0 until a.length()).mapNotNull { i ->
-                val o = a.optJSONObject(i) ?: return@mapNotNull null
-                val id = o.optString("id").ifEmpty { return@mapNotNull null }
-                val manifest = JSONArray()
-                val listed = o.optJSONArray("manifest")
-                for (k in 0 until (listed?.length() ?: 0)) {
-                    val e = listed!!.optJSONObject(k) ?: continue
-                    if (!CHAPTER_BASE.matches(e.optString("base"))) continue
-                    e.remove("file")
-                    manifest.put(e)
-                }
-                if (manifest.length() == 0) return@mapNotNull null
-                val f = o.optJSONArray("files")
-                val files = (0 until (f?.length() ?: 0)).mapNotNull { k ->
-                    val x = f!!.optJSONObject(k) ?: return@mapNotNull null
-                    val name = x.optString("name")
-                    if (BOOK_FILE.matches(name)) RemoteFile(name, x.optLong("size")) else null
-                }
-                RemoteBook(id, o.optString("title").ifEmpty { id }, manifest, o.optJSONObject("state") ?: JSONObject(), files)
-            }
-        }
 
         private val ASKS = listOf(
             "verbose_json" to listOf("word", "segment"),

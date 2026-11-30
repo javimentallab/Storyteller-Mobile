@@ -164,14 +164,6 @@
     <string name="pron_letters">逐字母读的缩写</string>
     <string name="pron_as_words">按单词读的缩写</string>
     <string name="pron_save">保存</string>
-    <string name="fetch_title">从电脑获取书籍</string>
-    <string name="fetch_help">来自 Storyteller 自己的服务器（st_server），使用朗读 URL。只会获取已完成的章节;电脑上的应用保持不变。</string>
-    <string name="fetch_loading">正在询问服务器…</string>
-    <string name="fetch_empty">该服务器还没有已完成的章节。</string>
-    <string name="fetch_unsupported">此服务没有书籍：只有 Storyteller 自己的服务器（st_server）才有。</string>
-    <string name="fetch_summary">%1$d / %2$d 章 · %3$s</string>
-    <string name="fetch_have_it">已在此处</string>
-    <string name="fetch_bring">获取</string>
 
     <string name="job_switch">切换到此项</string>
     <string name="job_add_to_line">加入队列</string>
@@ -185,4 +177,23 @@
     <string name="voice_upload_permission">只上传你自己的声音，或已获本人许可的声音。不要用它冒充他人。</string>
     <string name="page_real">第 %1$s 页，共 %2$d 页 · %3$d%%</string>
     <string name="page_approx">约第 %1$s 页，共 %2$d 页（估算） · %3$d%%</string>
+
+    <string name="share">分享</string>
+    <string name="share_title">分享“%1$s”</string>
+    <string name="share_package">有声书 (.storyteller) · %1$s</string>
+    <string name="share_epub">书 (EPUB) · %1$s</string>
+    <string name="share_help">接下来选择 WhatsApp、Telegram、邮件等。Storyteller 可以在电脑或另一部手机上打开它。</string>
+    <string name="share_mail">邮件通常不接受超过 25 MB；WhatsApp 和 Telegram 可以（最多 2 GB）。</string>
+    <string name="share_too_big">超过 WhatsApp 和 Telegram 接受的上限（2 GB）：请用云盘或数据线发送。</string>
+    <string name="share_preparing">正在准备分享“%1$s”…</string>
+    <string name="share_via">发送方式</string>
+    <string name="open_file">打开文件</string>
+    <string name="opening">正在打开“%1$s”…</string>
+    <string name="open_copy">“%1$s”已在你的书库中。要作为单独的副本“%2$s”添加吗？你现有的那本不会改动。</string>
+    <string name="open_copy_yes">添加副本</string>
+    <string name="err_pkg_not_package">这个文件不是 Storyteller 书（.storyteller），也不是 EPUB，或者已损坏。</string>
+    <string name="err_pkg_newer">这本书是用更新版本的 Storyteller 保存的。请更新应用后再打开。</string>
+    <string name="err_pkg_damaged">分享的书已损坏或不完整，所以没有打开。</string>
+    <string name="err_pkg_too_big">分享的书太大或格式不对，所以没有打开。</string>
+    <string name="err_pkg_nothing">这本书还没有可分享的内容。</string>
 </resources>

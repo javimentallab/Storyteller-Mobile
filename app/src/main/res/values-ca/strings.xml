@@ -165,14 +165,6 @@
     <string name="pron_letters">Sigles que es lletregen</string>
     <string name="pron_as_words">Sigles que es llegeixen com a paraula</string>
     <string name="pron_save">Desa</string>
-    <string name="fetch_title">Portar llibres de l\'escriptori</string>
-    <string name="fetch_help">Del servidor propi d\'Storyteller (st_server), a l\'URL de narració. Només venen els capítols acabats; l\'aplicació d\'escriptori es queda com està.</string>
-    <string name="fetch_loading">Preguntant al servidor…</string>
-    <string name="fetch_empty">Aquest servidor encara no té capítols acabats.</string>
-    <string name="fetch_unsupported">Aquest servei no té llibres: només el servidor propi d\'Storyteller (st_server).</string>
-    <string name="fetch_summary">%1$d de %2$d capítols · %3$s</string>
-    <string name="fetch_have_it">Ja el tens</string>
-    <string name="fetch_bring">Porta</string>
 
     <string name="job_switch">Passa a aquest</string>
     <string name="job_add_to_line">Posa a la cua</string>
@@ -186,4 +178,23 @@
     <string name="voice_upload_permission">Puja només la teva pròpia veu o la d\'algú que t\'hagi donat permís. No la facis servir per fer-te passar per una altra persona.</string>
     <string name="page_real">Pàg. %1$s de %2$d · %3$d %%</string>
     <string name="page_approx">Pàg. ≈%1$s de %2$d (aprox.) · %3$d %%</string>
+
+    <string name="share">Comparteix</string>
+    <string name="share_title">Comparteix «%1$s»</string>
+    <string name="share_package">Audiollibre (.storyteller) · %1$s</string>
+    <string name="share_epub">Llibre (EPUB) · %1$s</string>
+    <string name="share_help">Després tries WhatsApp, Telegram, correu… Storyteller l\'obre a l\'ordinador o en un altre mòbil.</string>
+    <string name="share_mail">El correu no sol acceptar més de 25 MB; WhatsApp i Telegram sí (fins a 2 GB).</string>
+    <string name="share_too_big">Més del que accepten WhatsApp i Telegram (2 GB): envia\'l per un núvol o amb un cable.</string>
+    <string name="share_preparing">S\'està preparant «%1$s» per compartir…</string>
+    <string name="share_via">Envia amb</string>
+    <string name="open_file">Obre un fitxer</string>
+    <string name="opening">S\'està obrint «%1$s»…</string>
+    <string name="open_copy">«%1$s» ja és a la teva biblioteca. L\'afegeixo com a còpia a part, «%2$s»? El que tens no es toca.</string>
+    <string name="open_copy_yes">Afegeix la còpia</string>
+    <string name="err_pkg_not_package">Aquest fitxer no és un llibre de Storyteller (.storyteller) ni un EPUB, o està malmès.</string>
+    <string name="err_pkg_newer">Aquest llibre es va desar amb una versió més nova de Storyteller. Actualitza l\'aplicació per obrir-lo.</string>
+    <string name="err_pkg_damaged">El llibre compartit està malmès o incomplet, així que no l\'he obert.</string>
+    <string name="err_pkg_too_big">El llibre compartit és massa gran o està mal fet, així que no l\'he obert.</string>
+    <string name="err_pkg_nothing">Aquest llibre encara no té res per compartir.</string>
 </resources>

@@ -166,14 +166,6 @@
     <string name="pron_letters">अक्षर-दर-अक्षर पढ़े जाने वाले संक्षिप्त रूप</string>
     <string name="pron_as_words">शब्द की तरह पढ़े जाने वाले संक्षिप्त रूप</string>
     <string name="pron_save">सहेजें</string>
-    <string name="fetch_title">कंप्यूटर से किताबें लाएँ</string>
-    <string name="fetch_help">Storyteller के अपने सर्वर (st_server) से, सुनाने वाले URL पर। सिर्फ़ पूरे हुए अध्याय आते हैं; कंप्यूटर का ऐप जैसा है वैसा ही रहता है।</string>
-    <string name="fetch_loading">सर्वर से पूछा जा रहा है…</string>
-    <string name="fetch_empty">उस सर्वर पर अभी कोई पूरा अध्याय नहीं है।</string>
-    <string name="fetch_unsupported">इस सेवा में किताबें नहीं हैं: वे सिर्फ़ Storyteller के अपने सर्वर (st_server) पर हैं।</string>
-    <string name="fetch_summary">%2$d में से %1$d अध्याय · %3$s</string>
-    <string name="fetch_have_it">पहले से यहाँ है</string>
-    <string name="fetch_bring">लाएँ</string>
 
     <string name="job_switch">इस पर जाएँ</string>
     <string name="job_add_to_line">कतार में जोड़ें</string>
@@ -187,4 +179,23 @@
     <string name="voice_upload_permission">सिर्फ़ अपनी आवाज़ या ऐसी आवाज़ अपलोड करें जिसके मालिक ने अनुमति दी हो। इसका उपयोग किसी और का रूप धरने के लिए न करें।</string>
     <string name="page_real">पृष्ठ %1$s / %2$d · %3$d%%</string>
     <string name="page_approx">पृष्ठ ≈%1$s / %2$d (अनुमानित) · %3$d%%</string>
+
+    <string name="share">साझा करें</string>
+    <string name="share_title">“%1$s” साझा करें</string>
+    <string name="share_package">ऑडियोबुक (.storyteller) · %1$s</string>
+    <string name="share_epub">किताब (EPUB) · %1$s</string>
+    <string name="share_help">आगे आप WhatsApp, Telegram, ईमेल… चुनेंगे। Storyteller इसे कंप्यूटर या दूसरे फ़ोन पर खोलता है।</string>
+    <string name="share_mail">ईमेल आमतौर पर 25 MB से ज़्यादा नहीं लेता; WhatsApp और Telegram लेते हैं (2 GB तक)।</string>
+    <string name="share_too_big">WhatsApp और Telegram की सीमा (2 GB) से ज़्यादा: क्लाउड या केबल से भेजें।</string>
+    <string name="share_preparing">“%1$s” को साझा करने के लिए तैयार किया जा रहा है…</string>
+    <string name="share_via">इससे भेजें</string>
+    <string name="open_file">फ़ाइल खोलें</string>
+    <string name="opening">“%1$s” खोला जा रहा है…</string>
+    <string name="open_copy">“%1$s” पहले से आपकी लाइब्रेरी में है। क्या इसे अलग प्रति “%2$s” के रूप में जोड़ दूँ? आपकी मौजूदा किताब जैसी है वैसी रहेगी।</string>
+    <string name="open_copy_yes">प्रति जोड़ें</string>
+    <string name="err_pkg_not_package">यह फ़ाइल न Storyteller की किताब (.storyteller) है, न EPUB, या ख़राब है।</string>
+    <string name="err_pkg_newer">यह किताब Storyteller के नए संस्करण से सहेजी गई थी। इसे खोलने के लिए ऐप अपडेट करें।</string>
+    <string name="err_pkg_damaged">साझा की गई किताब ख़राब या अधूरी है, इसलिए नहीं खोली गई।</string>
+    <string name="err_pkg_too_big">साझा की गई किताब बहुत बड़ी है या ठीक से नहीं बनी, इसलिए नहीं खोली गई।</string>
+    <string name="err_pkg_nothing">इस किताब में अभी साझा करने को कुछ नहीं है।</string>
 </resources>

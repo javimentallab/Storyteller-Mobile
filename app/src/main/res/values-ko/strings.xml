@@ -164,14 +164,6 @@
     <string name="pron_letters">한 글자씩 읽는 약어</string>
     <string name="pron_as_words">단어처럼 읽는 약어</string>
     <string name="pron_save">저장</string>
-    <string name="fetch_title">컴퓨터에서 책 가져오기</string>
-    <string name="fetch_help">Storyteller 자체 서버(st_server)에서 낭독 URL로 가져옵니다. 완료된 장만 오며, 컴퓨터의 앱은 그대로입니다.</string>
-    <string name="fetch_loading">서버에 묻는 중…</string>
-    <string name="fetch_empty">그 서버에는 아직 완료된 장이 없습니다.</string>
-    <string name="fetch_unsupported">이 서비스에는 책이 없습니다. Storyteller 자체 서버(st_server)에만 있습니다.</string>
-    <string name="fetch_summary">%2$d개 장 중 %1$d개 · %3$s</string>
-    <string name="fetch_have_it">이미 있음</string>
-    <string name="fetch_bring">가져오기</string>
 
     <string name="job_switch">이 작업으로 전환</string>
     <string name="job_add_to_line">대기열에 추가</string>
@@ -185,4 +177,23 @@
     <string name="voice_upload_permission">본인의 목소리나 당사자의 허락을 받은 목소리만 올리세요. 다른 사람을 사칭하는 데 쓰지 마세요.</string>
     <string name="page_real">%2$d쪽 중 %1$s쪽 · %3$d%%</string>
     <string name="page_approx">%2$d쪽 중 약 %1$s쪽(추정) · %3$d%%</string>
+
+    <string name="share">공유</string>
+    <string name="share_title">‘%1$s’ 공유</string>
+    <string name="share_package">오디오북 (.storyteller) · %1$s</string>
+    <string name="share_epub">책 (EPUB) · %1$s</string>
+    <string name="share_help">다음 단계에서 WhatsApp, Telegram, 이메일 등을 고릅니다. Storyteller로 컴퓨터나 다른 휴대폰에서 열 수 있습니다.</string>
+    <string name="share_mail">이메일은 보통 25 MB까지만 받지만 WhatsApp과 Telegram은 2 GB까지 됩니다.</string>
+    <string name="share_too_big">WhatsApp과 Telegram 한도(2 GB)를 넘습니다. 클라우드나 케이블로 보내세요.</string>
+    <string name="share_preparing">‘%1$s’을(를) 공유용으로 준비하는 중…</string>
+    <string name="share_via">보낼 앱</string>
+    <string name="open_file">파일 열기</string>
+    <string name="opening">‘%1$s’ 여는 중…</string>
+    <string name="open_copy">‘%1$s’은(는) 이미 서재에 있습니다. 별도 사본 ‘%2$s’(으)로 추가할까요? 지금 있는 책은 그대로 둡니다.</string>
+    <string name="open_copy_yes">사본 추가</string>
+    <string name="err_pkg_not_package">이 파일은 Storyteller 책(.storyteller)도 EPUB도 아니거나 손상되었습니다.</string>
+    <string name="err_pkg_newer">이 책은 더 새로운 버전의 Storyteller로 저장되었습니다. 열려면 앱을 업데이트하세요.</string>
+    <string name="err_pkg_damaged">공유받은 책이 손상되었거나 불완전해서 열지 않았습니다.</string>
+    <string name="err_pkg_too_big">공유받은 책이 너무 크거나 잘못 만들어져서 열지 않았습니다.</string>
+    <string name="err_pkg_nothing">이 책에는 아직 공유할 것이 없습니다.</string>
 </resources>

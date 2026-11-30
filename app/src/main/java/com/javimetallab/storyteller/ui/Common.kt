@@ -99,6 +99,11 @@ private fun errorRes(code: String): Int? = when (code) {
     "pron_unreadable" -> R.string.err_pron_unreadable
     "no_text" -> R.string.err_no_text
     "no_text_pdf" -> R.string.err_no_text_pdf
+    "pkg_not_zip", "pkg_not_package" -> R.string.err_pkg_not_package
+    "pkg_newer" -> R.string.err_pkg_newer
+    "pkg_bad_manifest", "pkg_bad_name", "pkg_missing" -> R.string.err_pkg_damaged
+    "pkg_too_big" -> R.string.err_pkg_too_big
+    "pkg_nothing" -> R.string.err_pkg_nothing
     else -> null
 }
 

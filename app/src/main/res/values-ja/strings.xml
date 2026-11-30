@@ -164,14 +164,6 @@
     <string name="pron_letters">1 文字ずつ読む略語</string>
     <string name="pron_as_words">単語として読む略語</string>
     <string name="pron_save">保存</string>
-    <string name="fetch_title">パソコンから本を取り込む</string>
-    <string name="fetch_help">Storyteller 独自のサーバー（st_server）から、朗読の URL で取り込みます。完了した章だけが届き、パソコンのアプリはそのままです。</string>
-    <string name="fetch_loading">サーバーに問い合わせ中…</string>
-    <string name="fetch_empty">そのサーバーにはまだ完了した章がありません。</string>
-    <string name="fetch_unsupported">このサービスに本はありません。本があるのは Storyteller 独自のサーバー（st_server）だけです。</string>
-    <string name="fetch_summary">%1$d / %2$d 章 · %3$s</string>
-    <string name="fetch_have_it">取り込み済み</string>
-    <string name="fetch_bring">取り込む</string>
 
     <string name="job_switch">これに切り替える</string>
     <string name="job_add_to_line">順番待ちに追加</string>
@@ -185,4 +177,23 @@
     <string name="voice_upload_permission">アップロードするのはご自身の声か、本人の許可を得た声だけにしてください。他人になりすますために使わないでください。</string>
     <string name="page_real">%2$dページ中%1$sページ · %3$d%%</string>
     <string name="page_approx">%2$dページ中約%1$sページ（概算） · %3$d%%</string>
+
+    <string name="share">共有</string>
+    <string name="share_title">「%1$s」を共有</string>
+    <string name="share_package">オーディオブック (.storyteller) · %1$s</string>
+    <string name="share_epub">本 (EPUB) · %1$s</string>
+    <string name="share_help">このあと WhatsApp、Telegram、メールなどを選びます。Storyteller ならパソコンや別のスマートフォンで開けます。</string>
+    <string name="share_mail">メールは通常 25 MB までですが、WhatsApp と Telegram は 2 GB まで送れます。</string>
+    <string name="share_too_big">WhatsApp と Telegram の上限（2 GB）を超えています。クラウドかケーブルで送ってください。</string>
+    <string name="share_preparing">「%1$s」を共有用に準備しています…</string>
+    <string name="share_via">送信アプリ</string>
+    <string name="open_file">ファイルを開く</string>
+    <string name="opening">「%1$s」を開いています…</string>
+    <string name="open_copy">「%1$s」はすでにライブラリにあります。別のコピー「%2$s」として追加しますか？ 今ある本はそのままです。</string>
+    <string name="open_copy_yes">コピーを追加</string>
+    <string name="err_pkg_not_package">このファイルは Storyteller の本（.storyteller）でも EPUB でもないか、壊れています。</string>
+    <string name="err_pkg_newer">この本は新しいバージョンの Storyteller で保存されています。開くにはアプリを更新してください。</string>
+    <string name="err_pkg_damaged">共有された本が壊れているか不完全なので、開きませんでした。</string>
+    <string name="err_pkg_too_big">共有された本が大きすぎるか正しく作られていないので、開きませんでした。</string>
+    <string name="err_pkg_nothing">この本にはまだ共有できるものがありません。</string>
 </resources>

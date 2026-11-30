@@ -40,6 +40,12 @@ japonés, coreano, tailandés e hindi.
   **página** por la que vas, la del libro impreso cuando el EPUB la trae, y el texto vuelve a seguir a la voz
   cinco segundos después de desplazarlo.
 - **Un trabajo a la vez**, con cola. Al pasar a otro trabajo se guarda lo que lleva el primero.
+- **Compartir un libro por mensaje**: *Compartir* en un libro manda su EPUB o, si está narrado, un archivo
+  `.storyteller` con el audio, el texto sincronizado y por dónde ibas, con la app que elijas (WhatsApp, Telegram,
+  correo…). Un `.storyteller` o un EPUB que te llegue se abre con *Abrir con…* o con *Abrir un archivo* en la
+  biblioteca, también el de Storyteller en el ordenador, listo para escuchar sin narrarlo otra vez. Nada pasa
+  por un servidor: el archivo es el libro entero. El formato está en `docs/share-format.md` de la app de
+  escritorio.
 
 ## Servicios
 
@@ -51,7 +57,7 @@ Cada trabajo tiene su URL, su clave de acceso y su modelo, en *Modelos*. Vale cu
 | Transcripción | `/v1/audio/transcriptions` | Whisper, público o tuyo |
 | Traducción | `/v1/chat/completions` | cualquier modelo de chat, también Ollama y llama.cpp |
 
-Subir una voz y traer libros terminados del escritorio solo funcionan con `st_server`.
+Subir una voz solo funciona con `st_server`.
 
 Los modelos que dan tiempos por palabra (como `whisper-1`) hacen mejores subtítulos. Con los que solo devuelven
 texto, el tiempo se reparte por longitud dentro de cada trozo de dos minutos.
