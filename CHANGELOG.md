@@ -5,6 +5,8 @@ This file collects what is done and not yet published.
 
 ## Unreleased
 
+## 1.2.0 — 2026-11-30
+
 ### Added
 - Share a book by message. *Share* in a book's menu sends its EPUB or, if it is narrated or half narrated, a
   `.storyteller` file (one ZIP with the EPUB, each chapter's audio, the synced text and where you were
@@ -23,6 +25,11 @@ This file collects what is done and not yet published.
 ### Changed
 - The library's buttons are four boxes of the same size, in two rows: *Narrate EPUB*, *Import audiobook*,
   *Translate* and *Open a file*. Each label has room for two lines in any language.
+- Licence: PolyForm Noncommercial 1.0.0 instead of MIT. Versions published before stay under MIT.
+
+### Fixed
+- Roman numerals in Spanish, such as «siglo XXI», are read as numbers, as on the desktop, instead of being
+  spelled out letter by letter.
 
 ### Removed
 - *Bring books from the desktop*, which fetched the finished chapters of the desktop's books from `st_server`.
