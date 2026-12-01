@@ -1,12 +1,12 @@
 # Allgemeine Nutzungsbedingungen — Storyteller Mobile (über Google Play vertriebene Version)
 
-*Letzte Aktualisierung: 8. November 2026*
+*Letzte Aktualisierung: 1. Dezember 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identität des Anbieters.** Die Anwendung Storyteller Mobile (die „App“) wird auf Google Play von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), angeboten. Jede Mitteilung im Zusammenhang mit diesen Bedingungen kann unter jotacomyn@gmail.com oder über https://github.com/javimentallab/Storyteller-Mobile/issues an den Anbieter gerichtet werden.
 
-**2. Gegenstand und Lizenz.** Diese Bedingungen regeln die Nutzung der über Google Play vertriebenen App. Ihr Erwerb räumt dem Nutzer gegen einmalige Zahlung eine Lizenz zur Nutzung auf seinen Geräten in dem von Google Play gestatteten Umfang ein. Der Quellcode der App wird gesondert unter der Lizenz PolyForm Noncommercial 1.0.0 vertrieben; diese Bedingungen gelten ausschließlich für die über Google Play vertriebene Version.
+**2. Gegenstand und Lizenz.** Diese Bedingungen regeln die Nutzung der über Google Play vertriebenen App. Ihr Erwerb räumt dem Nutzer gegen einmalige Zahlung eine Lizenz zur Nutzung auf seinen Geräten in dem von Google Play gestatteten Umfang ein. Der Quellcode der App wird gesondert unter der Lizenz PolyForm Noncommercial 1.0.0 vertrieben. Der Erwerb der App gewährt keine Rechte an ihrem Quellcode. Diese Bedingungen gelten ausschließlich für die über Google Play vertriebene Version.
 
 **3. Dienste Dritter.** Die App enthält weder ein Modell noch einen Dienst. Zum Vorlesen, Transkribieren oder Übersetzen benötigt der Nutzer einen eigenen Dienst oder ein Konto bei einem öffentlichen Dienst. Diese Dienste unterliegen ihren eigenen Bedingungen und Tarifen; der Nutzer schließt Verträge unmittelbar mit deren Betreibern und trägt die aus ihrer Nutzung entstehenden Kosten. Der Anbieter hat keine Kontrolle über diese Dienste, die geändert werden oder ihre Kompatibilität mit der App verlieren können.
 

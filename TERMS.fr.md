@@ -1,12 +1,12 @@
 # Conditions générales d'utilisation — Storyteller Mobile (version distribuée sur Google Play)
 
-*Dernière mise à jour : 8 novembre 2026*
+*Dernière mise à jour : 1er décembre 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identification du Fournisseur.** L'application Storyteller Mobile (l'« Application ») est proposée sur Google Play par Javier Comyn Pérez, domicilié à calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (le « Fournisseur »). Toute communication relative aux présentes conditions peut être adressée au Fournisseur à l'adresse jotacomyn@gmail.com ou via https://github.com/javimentallab/Storyteller-Mobile/issues.
 
-**2. Objet et licence.** Les présentes conditions régissent l'utilisation de l'Application distribuée via Google Play. Son acquisition confère à l'Utilisateur une licence d'utilisation, moyennant un paiement unique, sur ses appareils et dans les conditions permises par Google Play. Le code source de l'Application est distribué séparément sous licence PolyForm Noncommercial 1.0.0 ; les présentes conditions s'appliquent uniquement à la version distribuée sur Google Play.
+**2. Objet et licence.** Les présentes conditions régissent l'utilisation de l'Application distribuée via Google Play. Son acquisition confère à l'Utilisateur une licence d'utilisation, moyennant un paiement unique, sur ses appareils et dans les conditions permises par Google Play. Le code source de l'Application est distribué séparément sous licence PolyForm Noncommercial 1.0.0. L'acquisition de l'Application ne confère aucun droit sur son code source. Les présentes conditions s'appliquent uniquement à la version distribuée sur Google Play.
 
 **3. Services de tiers.** L'Application n'inclut aucun modèle ni service. Pour narrer, transcrire ou traduire, l'Utilisateur a besoin d'un service propre ou d'un compte auprès d'un service public. Ces services sont régis par leurs propres conditions et tarifs ; l'Utilisateur contracte directement avec leurs prestataires et assume les coûts découlant de leur utilisation. Le Fournisseur ne contrôle pas ces services, qui peuvent être modifiés ou cesser d'être compatibles avec l'Application.
 

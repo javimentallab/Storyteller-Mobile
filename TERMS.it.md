@@ -1,12 +1,12 @@
 # Condizioni generali d'uso — Storyteller Mobile (versione distribuita su Google Play)
 
-*Ultimo aggiornamento: 8 novembre 2026*
+*Ultimo aggiornamento: 1º dicembre 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Identificazione del Fornitore.** L'applicazione Storyteller Mobile (l'«App») è offerta su Google Play da Javier Comyn Pérez, con indirizzo in calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (il «Fornitore»). Qualsiasi comunicazione relativa alle presenti condizioni può essere indirizzata al Fornitore all'indirizzo jotacomyn@gmail.com o tramite https://github.com/javimentallab/Storyteller-Mobile/issues.
 
-**2. Oggetto e licenza.** Le presenti condizioni disciplinano l'uso dell'App distribuita tramite Google Play. Il suo acquisto conferisce all'Utente una licenza d'uso, mediante pagamento unico, sui propri dispositivi e nei termini consentiti da Google Play. Il codice sorgente dell'App è distribuito separatamente sotto licenza PolyForm Noncommercial 1.0.0; le presenti condizioni si applicano esclusivamente alla versione distribuita su Google Play.
+**2. Oggetto e licenza.** Le presenti condizioni disciplinano l'uso dell'App distribuita tramite Google Play. Il suo acquisto conferisce all'Utente una licenza d'uso, mediante pagamento unico, sui propri dispositivi e nei termini consentiti da Google Play. Il codice sorgente dell'App è distribuito separatamente sotto licenza PolyForm Noncommercial 1.0.0. L'acquisto dell'App non conferisce diritti sul suo codice sorgente. Le presenti condizioni si applicano esclusivamente alla versione distribuita su Google Play.
 
 **3. Servizi di terzi.** L'App non include alcun modello né servizio. Per narrare, trascrivere o tradurre, l'Utente necessita di un servizio proprio o di un account presso un servizio pubblico. Tali servizi sono disciplinati dai propri termini e dalle proprie tariffe; l'Utente stipula il contratto direttamente con i relativi prestatori e sostiene i costi derivanti dal loro uso. Il Fornitore non controlla tali servizi, che possono essere modificati o cessare di essere compatibili con l'App.
 

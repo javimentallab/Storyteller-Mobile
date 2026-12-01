@@ -1,12 +1,12 @@
 # Erabilera-baldintza orokorrak — Storyteller Mobile (Google Play plataforman banatutako bertsioa)
 
-*Azken eguneratzea: 2026ko azaroaren 8a*
+*Azken eguneratzea: 2026ko abenduaren 1a*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
 **1. Hornitzailearen identifikazioa.** Storyteller Mobile aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») eskaintzen du Google Play plataforman; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Baldintza hauei buruzko edozein komunikazio Hornitzaileari bidal dakioke jotacomyn@gmail.com helbidera edo https://github.com/javimentallab/Storyteller-Mobile/issues helbidearen bidez.
 
-**2. Xedea eta lizentzia.** Baldintza hauek Google Play bidez banatutako Aplikazioaren erabilera arautzen dute. Aplikazioa eskuratzeak erabilera-lizentzia bat ematen dio Erabiltzaileari, ordainketa bakar baten bidez, haren gailuetan eta Google Playk baimentzen dituen baldintzetan. Aplikazioaren iturburu-kodea bereizita banatzen da, PolyForm Noncommercial 1.0.0 lizentziapean; baldintza hauek Google Play plataforman banatutako bertsioari soilik aplikatzen zaizkio.
+**2. Xedea eta lizentzia.** Baldintza hauek Google Play bidez banatutako Aplikazioaren erabilera arautzen dute. Aplikazioa eskuratzeak erabilera-lizentzia bat ematen dio Erabiltzaileari, ordainketa bakar baten bidez, haren gailuetan eta Google Playk baimentzen dituen baldintzetan. Aplikazioaren iturburu-kodea bereizita banatzen da, PolyForm Noncommercial 1.0.0 lizentziapean. Aplikazioa eskuratzeak ez du haren iturburu-kodearen gaineko eskubiderik ematen. Baldintza hauek Google Play plataforman banatutako bertsioari soilik aplikatzen zaizkio.
 
 **3. Hirugarrenen zerbitzuak.** Aplikazioak ez du inolako eredurik ezta zerbitzurik ere. Narratzeko, transkribatzeko edo itzultzeko, Erabiltzaileak zerbitzu propio bat edo zerbitzu publiko bateko kontu bat behar du. Zerbitzu horiek beren baldintzen eta tarifen arabera arautzen dira; Erabiltzaileak zuzenean kontratatzen du haien emaileekin eta bere gain hartzen ditu haien erabileratik eratorritako kostuak. Hornitzaileak ez ditu zerbitzu horiek kontrolatzen, eta zerbitzuok aldatu egin daitezke edo Aplikazioarekin bateragarri izateari utzi.
 
