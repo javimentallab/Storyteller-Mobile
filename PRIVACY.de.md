@@ -20,6 +20,8 @@ Jede Anfrage enthält den vom Nutzer für den jeweiligen Dienst bereitgestellten
 
 Befindet sich die Adresse eines Dienstes außerhalb des Heimnetzwerks des Nutzers und verwendet sie kein HTTPS, warnt die App, dass der Text unverschlüsselt übermittelt würde, und sendet den Zugangsschlüssel nicht an diese Adresse.
 
+Verwendet der Nutzer die Funktion *Teilen*, erstellt die App eine Kopie des Buches im EPUB-Format oder als .storyteller-Paket, die den beim Vorlesen erzeugten Ton, die Untertitel und die Hörposition enthalten kann, und übergibt sie an das Teilen-Menü von Android und an die vom Nutzer gewählte App; deren weitere Verarbeitung richtet sich nach den Bedingungen dieser App. Die Kopie wird im Cache der App gespeichert, bis der Nutzer ein anderes Buch teilt, unbeschadet dessen, dass das Android-System sie früher löschen kann. Das Paket enthält weder die vom Nutzer eingebundene Sprachaufnahme noch die Zugangsschlüssel oder die Adressen der eingerichteten Dienste.
+
 ## 3. Meldung von Inhalten
 
 Die Funktion *Inhalt melden* öffnet innerhalb der App ein Google-Formular. Die Informationen, die der Nutzer darin eingibt, gelangen über Google nach dessen Bedingungen an den Anbieter. Die App fügt keine weiteren Daten hinzu: weder die Bücher noch die Zugangsschlüssel noch sonstige Informationen.

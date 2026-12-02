@@ -20,6 +20,8 @@ Each request includes the access key provided by the User for the relevant servi
 
 If the address of a service is outside the User's home network and does not use HTTPS, the App warns that the text would be transmitted unencrypted and does not send the access key to that address.
 
+If the User uses the *Share* function, the App creates a copy of the book, in EPUB format or as a .storyteller package, which may include the narrated audio, the subtitles and the listening position, and hands it over to the Android share menu and to the app chosen by the User; any further processing by that app is governed by its own terms. The copy is kept in the App's cache until the User shares another book, without prejudice to the Android system deleting it sooner. The package does not include the voice recording uploaded by the User, the access keys or the addresses of the configured services.
+
 ## 3. Reporting content
 
 The *Report content* function opens a Google form within the App. The information the User enters in it reaches the Provider through Google, under Google's terms. The App adds no other data: neither the books, nor the access keys, nor any other information.

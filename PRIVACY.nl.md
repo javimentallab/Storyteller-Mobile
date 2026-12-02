@@ -20,6 +20,8 @@ Elk verzoek bevat de door de Gebruiker voor de betreffende dienst verstrekte toe
 
 Indien het adres van een dienst zich buiten het thuisnetwerk van de Gebruiker bevindt en geen HTTPS gebruikt, waarschuwt de App dat de tekst onversleuteld zou worden doorgegeven en verzendt zij de toegangssleutel niet naar dat adres.
 
+Indien de Gebruiker de functie *Delen* gebruikt, maakt de App een kopie van het boek, in EPUB-formaat of als .storyteller-pakket, die de voorgelezen audio, de ondertitels en de luisterpositie kan bevatten, en draagt zij deze over aan het deelmenu van Android en aan de door de Gebruiker gekozen app; de verdere verwerking door die app valt onder de voorwaarden daarvan. De kopie wordt in het cachegeheugen van de App bewaard totdat de Gebruiker een ander boek deelt, onverminderd de mogelijkheid dat het Android-systeem haar eerder verwijdert. Het pakket bevat noch de door de Gebruiker toegevoegde stemopname, noch de toegangssleutels, noch de adressen van de ingestelde diensten.
+
 ## 3. Melding van inhoud
 
 De functie *Inhoud melden* opent, binnen de App, een formulier van Google. De informatie die de Gebruiker daarin invoert, bereikt de Aanbieder via Google, overeenkomstig de voorwaarden van Google. De App voegt geen andere gegevens toe: noch de boeken, noch de toegangssleutels, noch enige andere informatie.

@@ -20,6 +20,8 @@ Eskaera bakoitzak Erabiltzaileak dagokion zerbitzurako emandako sarbide-gakoa da
 
 Zerbitzu baten helbidea Erabiltzailearen etxeko saretik kanpo badago eta HTTPS erabiltzen ez badu, Aplikazioak ohartarazten du testua zifratu gabe igorriko litzatekeela, eta ez du sarbide-gakoa helbide horretara bidaltzen.
 
+Erabiltzaileak *Partekatu* funtzioa erabiltzen badu, Aplikazioak liburuaren kopia bat sortzen du, EPUB formatuan edo .storyteller pakete gisa, eta kopia horrek narratutako audioa, azpitituluak eta entzute-puntua izan ditzake; Aplikazioak kopia Androiden partekatzeko menuari eta Erabiltzaileak aukeratzen duen aplikazioari ematen die, eta aplikazio horrek ondoren egiten duen tratamendua haren baldintzek arautzen dute. Kopia Aplikazioaren cache-memorian gordetzen da, Erabiltzaileak beste liburu bat partekatu arte, Android sistemak lehenago ezabatu ahal izatearen kalterik gabe. Paketeak ez ditu barne hartzen Erabiltzaileak gehitutako ahots-grabazioa, sarbide-gakoak ezta konfiguratutako zerbitzuen helbideak ere.
+
 ## 3. Edukia salatzea
 
 *Salatu edukia* funtzioak Google inprimaki bat irekitzen du Aplikazioaren barruan. Erabiltzaileak bertan idazten duen informazioa Googleren bidez iristen zaio Hornitzaileari, Googleren baldintzen arabera. Aplikazioak ez du beste daturik gehitzen: ez libururik, ez sarbide-gakorik, ez beste inolako informaziorik.

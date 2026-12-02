@@ -20,6 +20,8 @@ Każde żądanie zawiera klucz dostępu podany przez Użytkownika dla danej usł
 
 Jeżeli adres usługi znajduje się poza siecią domową Użytkownika i nie używa HTTPS, Aplikacja ostrzega, że tekst byłby przesyłany bez szyfrowania, i nie wysyła klucza dostępu na ten adres.
 
+Jeżeli Użytkownik korzysta z funkcji *Udostępnij*, Aplikacja tworzy kopię książki w formacie EPUB lub w postaci pakietu .storyteller, która może zawierać dźwięk wygenerowany podczas czytania, napisy i pozycję odsłuchu, i przekazuje ją do menu udostępniania systemu Android oraz do aplikacji wybranej przez Użytkownika; dalsze przetwarzanie przez tę aplikację podlega jej własnym warunkom. Kopia jest przechowywana w pamięci podręcznej Aplikacji do czasu, aż Użytkownik udostępni inną książkę, bez uszczerbku dla możliwości wcześniejszego jej usunięcia przez system Android. Pakiet nie zawiera nagrania głosu dodanego przez Użytkownika, kluczy dostępu ani adresów skonfigurowanych usług.
+
 ## 3. Zgłaszanie treści
 
 Funkcja *Zgłoś treść* otwiera w Aplikacji formularz Google. Informacje wprowadzone w nim przez Użytkownika docierają do Dostawcy za pośrednictwem Google, na podstawie warunków Google. Aplikacja nie dodaje żadnych innych danych: ani książek, ani kluczy dostępu, ani żadnych innych informacji.

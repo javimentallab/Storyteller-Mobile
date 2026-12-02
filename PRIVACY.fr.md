@@ -20,6 +20,8 @@ Chaque requête inclut la clé d'accès fournie par l'Utilisateur pour le servic
 
 Si l'adresse d'un service se trouve en dehors du réseau domestique de l'Utilisateur et n'utilise pas HTTPS, l'Application avertit que le texte serait transmis sans chiffrement et n'envoie pas la clé d'accès à cette adresse.
 
+Si l'Utilisateur utilise la fonction *Partager*, l'Application génère une copie du livre, au format EPUB ou sous forme de paquet .storyteller, qui peut inclure l'audio narré, les sous-titres et la position d'écoute, et la remet au menu de partage d'Android et à l'application choisie par l'Utilisateur ; le traitement ultérieur de la copie par cette application est régi par les conditions de celle-ci. La copie est conservée dans la mémoire cache de l'Application jusqu'à ce que l'Utilisateur partage un autre livre, sans préjudice de la possibilité pour le système Android de la supprimer plus tôt. Le paquet n'inclut ni l'enregistrement vocal incorporé par l'Utilisateur, ni les clés d'accès, ni les adresses des services configurés.
+
 ## 3. Signalement de contenu
 
 La fonction *Signaler un contenu* ouvre, dans l'Application, un formulaire Google. Les informations que l'Utilisateur y saisit parviennent au Fournisseur par l'intermédiaire de Google, conformément aux conditions de celui-ci. L'Application n'ajoute aucune autre donnée : ni les livres, ni les clés d'accès, ni aucune autre information.

@@ -20,6 +20,8 @@ Ogni richiesta include la chiave di accesso fornita dall'Utente per il servizio 
 
 Se l'indirizzo di un servizio si trova al di fuori della rete domestica dell'Utente e non utilizza HTTPS, l'App avverte che il testo sarebbe trasmesso senza essere cifrato e non invia la chiave di accesso a tale indirizzo.
 
+Se l'Utente utilizza la funzione *Condividi*, l'App genera una copia del libro, in formato EPUB o come pacchetto .storyteller, che può includere l'audio narrato, i sottotitoli e il punto di ascolto, e la consegna al menu di condivisione di Android e all'applicazione scelta dall'Utente; il successivo trattamento da parte di quest'ultima è disciplinato dalle relative condizioni. La copia è conservata nella memoria cache dell'App finché l'Utente non condivide un altro libro, fermo restando che il sistema Android può cancellarla prima. Il pacchetto non include né la registrazione vocale caricata dall'Utente, né le chiavi di accesso, né gli indirizzi dei servizi configurati.
+
 ## 3. Segnalazione di contenuti
 
 La funzione *Segnala contenuti* apre, all'interno dell'App, un modulo di Google. Le informazioni che l'Utente vi inserisce pervengono al Fornitore tramite Google, secondo i termini di quest'ultimo. L'App non aggiunge alcun altro dato: né i libri, né le chiavi di accesso, né alcun'altra informazione.

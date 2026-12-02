@@ -20,6 +20,8 @@ Cada solicitud incluye la clave de acceso facilitada por el Usuario para el serv
 
 Si la dirección de un servicio se encuentra fuera de la red doméstica del Usuario y no utiliza HTTPS, la Aplicación advierte de que el texto se transmitiría sin cifrar y no envía la clave de acceso a dicha dirección.
 
+Si el Usuario utiliza la función *Compartir*, la Aplicación genera una copia del libro, en formato EPUB o como paquete .storyteller, que puede incluir el audio narrado, los subtítulos y el punto de escucha, y la entrega al menú de compartir de Android y a la aplicación que el Usuario elija, cuyo tratamiento posterior se rige por las condiciones de esta. La copia se guarda en la memoria caché de la Aplicación hasta que el Usuario comparte otro libro, sin perjuicio de que el sistema Android pueda eliminarla antes. El paquete no incluye la grabación de voz incorporada por el Usuario, las claves de acceso ni las direcciones de los servicios configurados.
+
 ## 3. Denuncia de contenido
 
 La función *Denunciar contenido* abre, dentro de la Aplicación, un formulario de Google. La información que el Usuario introduzca en él llega al Titular a través de Google, conforme a las condiciones de este. La Aplicación no añade ningún otro dato: ni los libros, ni las claves de acceso, ni ninguna otra información.

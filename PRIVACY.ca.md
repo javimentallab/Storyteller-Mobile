@@ -20,6 +20,8 @@ Cada sol·licitud inclou la clau d'accés facilitada per l'Usuari per al servei 
 
 Si l'adreça d'un servei es troba fora de la xarxa domèstica de l'Usuari i no utilitza HTTPS, l'Aplicació adverteix que el text es transmetria sense xifrar i no envia la clau d'accés a aquesta adreça.
 
+Si l'Usuari utilitza la funció *Comparteix*, l'Aplicació genera una còpia del llibre, en format EPUB o com a paquet .storyteller, que pot incloure l'àudio narrat, els subtítols i el punt d'escolta, i la lliura al menú de compartir d'Android i a l'aplicació que l'Usuari triï, el tractament posterior de la qual es regeix per les condicions d'aquesta. La còpia es desa a la memòria cau de l'Aplicació fins que l'Usuari comparteix un altre llibre, sens perjudici que el sistema Android la pugui eliminar abans. El paquet no inclou la gravació de veu incorporada per l'Usuari, les claus d'accés ni les adreces dels serveis configurats.
+
 ## 3. Denúncia de contingut
 
 La funció *Denuncia contingut* obre, dins de l'Aplicació, un formulari de Google. La informació que l'Usuari hi introdueixi arriba al Prestador a través de Google, d'acord amb les condicions d'aquest. L'Aplicació no hi afegeix cap altra dada: ni els llibres, ni les claus d'accés, ni cap altra informació.

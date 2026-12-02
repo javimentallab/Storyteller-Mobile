@@ -20,6 +20,8 @@ Cada solicitude inclúe a chave de acceso facilitada polo Usuario para o servizo
 
 Se o enderezo dun servizo se atopa fóra da rede doméstica do Usuario e non utiliza HTTPS, a Aplicación advirte de que o texto se transmitiría sen cifrar e non envía a chave de acceso a ese enderezo.
 
+Se o Usuario utiliza a función *Compartir*, a Aplicación xera unha copia do libro, en formato EPUB ou como paquete .storyteller, que pode incluír o audio narrado, os subtítulos e o punto de escoita, e entrégaa ao menú de compartir de Android e á aplicación que o Usuario elixa, cuxo tratamento posterior se rexe polas condicións desta. A copia gárdase na memoria caché da Aplicación ata que o Usuario comparte outro libro, sen prexuízo de que o sistema Android poida eliminala antes. O paquete non inclúe a gravación de voz incorporada polo Usuario, as chaves de acceso nin os enderezos dos servizos configurados.
+
 ## 3. Denuncia de contido
 
 A función *Denunciar contido* abre, dentro da Aplicación, un formulario de Google. A información que o Usuario introduza nel chega ao Prestador a través de Google, conforme ás condicións deste. A Aplicación non engade ningún outro dato: nin os libros, nin as chaves de acceso, nin ningunha outra información.
