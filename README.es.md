@@ -15,14 +15,15 @@
 
 App de Android que convierte un **EPUB en un audiolibro narrado** con voz neural y lo reproduce con
 **subtítulos que siguen el audio**. También **importa audiolibros** y los transcribe para hacer esos
-subtítulos, y **traduce libros y documentos**.
+subtítulos, y **traduce libros y documentos**. Un libro se puede **compartir por mensaje**, narrado o no,
+con otro teléfono o con la app de escritorio, y se abre listo para escuchar.
 
 **En el teléfono no corre ningún modelo**, así que la app ocupa poco. Para cada trabajo eliges el servicio
 que lo hace: uno público con tu clave de acceso o uno tuyo en tu red. Funciona por sí sola: no necesitas la
 [app de escritorio](https://github.com/javimentallab/Storyteller), aunque su servidor funciona con esta.
 
-En inglés, español, portugués, francés, alemán, italiano, neerlandés, polaco, ruso, ucraniano, chino,
-japonés, coreano, tailandés e hindi.
+En inglés, español, catalán, gallego, euskera, portugués, francés, alemán, italiano, neerlandés, polaco, ruso,
+ucraniano, chino, japonés, coreano, tailandés e hindi.
 
 ## Funciones
 
@@ -44,7 +45,8 @@ japonés, coreano, tailandés e hindi.
   `.storyteller` con el audio, el texto sincronizado y por dónde ibas, con la app que elijas (WhatsApp, Telegram,
   correo…). Un `.storyteller` o un EPUB que te llegue se abre con *Abrir con…* o con *Abrir un archivo* en la
   biblioteca, también el de Storyteller en el ordenador, listo para escuchar sin narrarlo otra vez. Nada pasa
-  por un servidor: el archivo es el libro entero. El formato está en `docs/share-format.md` de la app de
+  por un servidor: el archivo es el libro entero. El formato se describe en
+  [share-format.md](https://github.com/javimentallab/Storyteller/blob/main/docs/share-format.md), en la app de
   escritorio.
 
 ## Servicios
@@ -70,7 +72,9 @@ se han probado.**
 Tu texto y tu audio van a los servicios que elijas y a nada más. Quien lleva un servicio puede ver lo que le
 mandas, y uno de pago lo cobra: la app te dice cuánto texto enviará antes de narrar. Las claves de acceso se
 guardan cifradas con el Keystore de Android. La app avisa cuando un texto viajaría sin cifrar más
-allá de tu red de casa, y ahí no envía tu clave. Más en [PRIVACY](PRIVACY.md), en inglés.
+allá de tu red de casa, y ahí no envía tu clave. Un libro que compartes va solo por la app que elijas, y nunca
+lleva tus claves de acceso, las direcciones de tus servidores ni grabaciones de tu voz. Más en la
+[política de privacidad](PRIVACY.es.md) y en las [condiciones de uso](TERMS.es.md).
 
 ## Instalar
 
@@ -86,4 +90,4 @@ Consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés. Para avisar en privado de 
 
 ## Licencia
 
-[PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 1.1.4 se publicaron con licencia MIT. Las bibliotecas y datos de terceros que lleva el APK están en [NOTICE](NOTICE).
+Código fuente disponible con licencia [PolyForm Noncommercial 1.0.0](LICENSE): se permite cualquier uso no comercial; el uso comercial necesita permiso del autor. Las versiones hasta la 1.1.4 se publicaron con licencia MIT. Las bibliotecas y datos de terceros que lleva el APK están en [NOTICE](NOTICE).

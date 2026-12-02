@@ -15,14 +15,15 @@
 
 Android app that turns an **EPUB into a narrated audiobook** with a neural voice and plays it with
 **subtitles that follow the audio**. It also **imports audiobooks** and transcribes them to make those
-subtitles, and **translates books and documents**.
+subtitles, and **translates books and documents**. A book can be **shared by message**, narrated or not,
+with another phone or with the desktop app, and opens ready to listen.
 
 **No model runs on the phone**, so the app stays small. For each job you choose the service that does it:
 a public one with your access key, or one of your own on your network. It stands on its own: you don't
 need the [desktop app](https://github.com/javimentallab/Storyteller), though its server works with this one.
 
-In English, Spanish, Portuguese, French, German, Italian, Dutch, Polish, Russian, Ukrainian, Chinese,
-Japanese, Korean, Thai and Hindi.
+In English, Spanish, Catalan, Galician, Basque, Portuguese, French, German, Italian, Dutch, Polish, Russian,
+Ukrainian, Chinese, Japanese, Korean, Thai and Hindi.
 
 ## Features
 
@@ -44,7 +45,8 @@ Japanese, Korean, Thai and Hindi.
   with the audio, the synced text and where you were listening, through the app you choose (WhatsApp, Telegram,
   email…). A `.storyteller` or an EPUB that arrives opens with *Open with…* or *Open a file* in the library, also
   one from Storyteller on a computer, ready to listen without narrating it again. Nothing goes through a server:
-  the file is the whole book. The format is the desktop app's `docs/share-format.md`.
+  the file is the whole book. The format is described in the desktop app's
+  [share-format.md](https://github.com/javimentallab/Storyteller/blob/main/docs/share-format.md).
 
 ## Services
 
@@ -69,7 +71,9 @@ haven't been tested.**
 Your text and audio go to the services you choose, and to nothing else. Whoever runs a service can see what
 you send it, and a paid service charges for it: the app tells you how much text it will send before narrating.
 Access keys are stored encrypted with the Android Keystore. The app warns you when a text would travel
-without encryption beyond your home network, and it doesn't send your key there. More in [PRIVACY](PRIVACY.md).
+without encryption beyond your home network, and it doesn't send your key there. A book you share goes only
+through the app you choose, and never carries your access keys, server addresses or voice recordings.
+More in the [privacy policy](PRIVACY.md) and the [terms of use](TERMS.md).
 
 ## Install
 
@@ -85,4 +89,4 @@ See [CONTRIBUTING](CONTRIBUTING.md). To report a security problem privately, see
 
 ## License
 
-[PolyForm Noncommercial 1.0.0](LICENSE): any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 1.1.4 were released under the MIT licence. The third-party libraries and data in the APK are listed in [NOTICE](NOTICE).
+Source code available under the [PolyForm Noncommercial 1.0.0](LICENSE) licence: any noncommercial use is allowed; commercial use needs the author's permission. Versions up to 1.1.4 were released under the MIT licence. The third-party libraries and data in the APK are listed in [NOTICE](NOTICE).

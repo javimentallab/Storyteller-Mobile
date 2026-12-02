@@ -26,6 +26,14 @@ This file collects what is done and not yet published.
 - The library's buttons are four boxes of the same size, in two rows: *Narrate EPUB*, *Import audiobook*,
   *Translate* and *Open a file*. Each label has room for two lines in any language.
 - Licence: PolyForm Noncommercial 1.0.0 instead of MIT. Versions published before stay under MIT.
+- Privacy policy and terms of use, in the 18 languages (last updated 2 December 2026). The policy says what a
+  shared copy contains (the book, its narrated audio, subtitles and listening place; never the voice recording,
+  access keys or server addresses), that it stays in the app's cache until another book is shared, and that
+  files already sent to other apps aren't deleted when the app is uninstalled. The terms add that buying the app
+  grants no rights over its source code, and that distributing audio with another person's voice without that
+  person's permission is not allowed. `NOTICE` says how the licence applies in Spain (Spanish law and courts,
+  without prejudice to consumer rules), and `CONTRIBUTING` asks for a written rights assignment before
+  accepting code.
 
 ### Fixed
 - Roman numerals in Spanish, such as «siglo XXI», are read as numbers, as on the desktop, instead of being
