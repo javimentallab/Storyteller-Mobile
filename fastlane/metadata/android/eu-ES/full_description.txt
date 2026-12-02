@@ -5,6 +5,7 @@
 <li><b>Inportatu</b> audioliburu bat: telefonora kopiatzen da eta zatika transkribatzen da azpititulu sinkronizatuak egiteko.</li>
 <li><b>Itzuli</b> EPUB, PDF, Word, PowerPoint, Excel, azpitituluak eta testua. PDF bat EPUB itzuli gisa ateratzen da, bere maketaziorik gabe.</li>
 <li><b>Entzun</b> kapituluekin, edozein posiziotarako jauziekin eta bigarren planoko erreprodukzioarekin.</li>
+<li><b>Partekatu</b> liburuak WhatsApp, Telegram edo beste aplikazio baten bidez: EPUB gisa edo, narratuta badago, .storyteller fitxategi gisa (audioa, testu sinkronizatua eta entzuteko puntua barne). Jasotako liburuak aplikazioan irekitzen dira, entzuteko prest, baita ordenagailuko Storyteller-enak ere.</li>
 </ul>
 <p>Zure testua eta audioa aukeratzen dituzun zerbitzuetara bakarrik doaz, eta haiek kudeatzen dituenak ikus dezake bidaltzen duzuna. Sarbide-gakoak zifratuta gordetzen dira telefonoan. Konturik, iragarkirik eta analisirik gabe.</p>
 <p>Euskaraz, gaztelaniaz, ingelesez, katalanez, galizieraz, portugesez, frantsesez, alemanez, italieraz, nederlanderaz, polonieraz, errusieraz, ukraineraz, txineraz, japonieraz, koreeraz, thailanderaz eta hindiz eskuragarri.</p>

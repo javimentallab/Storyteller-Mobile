@@ -5,6 +5,7 @@
 <li><b>Importar</b> un audiolibro: cópiase ao teléfono e transcríbese por anacos para facer os subtítulos sincronizados.</li>
 <li><b>Traducir</b> EPUB, PDF, Word, PowerPoint, Excel, subtítulos e texto. Un PDF sae como EPUB traducido, sen a súa maquetación.</li>
 <li><b>Escoitar</b> con capítulos, saltos a calquera posición e reprodución en segundo plano.</li>
+<li><b>Compartir</b> un libro por WhatsApp, Telegram ou calquera outra aplicación: como EPUB ou, se está narrado, como ficheiro .storyteller co audio, o texto sincronizado e por onde ías. Os que che cheguen ábrense na aplicación listos para escoitar, tamén os de Storyteller no ordenador.</li>
 </ul>
 <p>O teu texto e o teu audio van só aos servizos que elixas, e quen os leva pode ver o que mandas. As chaves de acceso gárdanse cifradas no teléfono. Sen contas, anuncios nin analíticas.</p>
 <p>Dispoñible en galego, castelán, inglés, catalán, éuscaro, portugués, francés, alemán, italiano, neerlandés, polaco, ruso, ucraíno, chinés, xaponés, coreano, tailandés e hindi.</p>

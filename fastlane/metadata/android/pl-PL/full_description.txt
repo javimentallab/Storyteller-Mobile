@@ -5,6 +5,7 @@
 <li><b>Import</b>: audiobook jest kopiowany na telefon i transkrybowany fragmentami, aby utworzyć zsynchronizowane napisy.</li>
 <li><b>Tłumaczenie</b>: EPUB, PDF, Word, PowerPoint, Excel, napisy i tekst. PDF wychodzi jako przetłumaczony EPUB, bez układu strony.</li>
 <li><b>Słuchanie</b>: rozdziały, skoki do dowolnej pozycji i odtwarzanie w tle.</li>
+<li><b>Udostępnianie</b>: książka przez WhatsApp, Telegram lub inną aplikację, jako EPUB albo, jeśli jest już przeczytana, jako plik .storyteller z dźwiękiem, zsynchronizowanym tekstem i miejscem słuchania. Otrzymane książki otwierają się w aplikacji gotowe do słuchania, także te ze Storytellera na komputerze.</li>
 </ul>
 <p>Twój tekst i dźwięk trafiają tylko do wybranych usług, a ich operatorzy widzą to, co wysyłasz. Klucze dostępu są przechowywane na telefonie w postaci zaszyfrowanej. Bez kont, reklam i analityki.</p>
 <p>Dostępna po polsku, angielsku, hiszpańsku, katalońsku, galicyjsku, baskijsku, portugalsku, francusku, niemiecku, włosku, niderlandzku, rosyjsku, ukraińsku, chińsku, japońsku, koreańsku, tajsku i w hindi.</p>

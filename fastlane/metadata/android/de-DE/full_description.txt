@@ -5,6 +5,7 @@
 <li><b>Importieren</b>: ein Hörbuch wird aufs Telefon kopiert und stückweise transkribiert, um die synchronen Untertitel zu erstellen.</li>
 <li><b>Übersetzen</b>: EPUB, PDF, Word, PowerPoint, Excel, Untertitel und Text. Ein PDF wird zu einem übersetzten EPUB, ohne sein Layout.</li>
 <li><b>Anhören</b>: mit Kapiteln, Sprüngen an jede Position und Wiedergabe im Hintergrund.</li>
+<li><b>Teilen</b>: ein Buch über WhatsApp, Telegram oder jede andere App, als EPUB oder, wenn es vorgelesen ist, als .storyteller-Datei mit Audio, synchronisiertem Text und deiner Hörposition. Empfangene Bücher öffnen sich in der App und sind sofort hörbereit, auch aus Storyteller am Computer.</li>
 </ul>
 <p>Dein Text und dein Audio gehen nur an die Dienste, die du wählst, und deren Betreiber können sehen, was du schickst. Zugangsschlüssel werden verschlüsselt auf dem Telefon gespeichert. Keine Konten, keine Werbung, keine Analysen.</p>
 <p>Verfügbar auf Deutsch, Englisch, Spanisch, Katalanisch, Galicisch, Baskisch, Portugiesisch, Französisch, Italienisch, Niederländisch, Polnisch, Russisch, Ukrainisch, Chinesisch, Japanisch, Koreanisch, Thai und Hindi.</p>
