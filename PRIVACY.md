@@ -35,7 +35,7 @@ As required by Article 13 of Regulation (EU) 2016/679 of the European Parliament
 
 The retention periods for reports and for purchase data are set out in sections 3 and 7. Retention of data by the services chosen by the User is governed by their own terms.
 
-On the device, the books, their audio and subtitles, translations, settings and pronunciation dictionaries remain in the App's own folders until the User deletes them or uninstalls the App. Access keys are stored encrypted with the Android Keystore. Uninstalling the App deletes all of this data, except for files the User has saved elsewhere with the *Save as* function.
+On the device, the books, their audio and subtitles, translations, settings and pronunciation dictionaries remain in the App's own folders until the User deletes them or uninstalls the App. Access keys are stored encrypted with the Android Keystore. Uninstalling the App deletes all of this data, except for files the User has saved elsewhere with the *Save as* function or shared with other apps with the *Share* function.
 
 ## 5. Backups
 

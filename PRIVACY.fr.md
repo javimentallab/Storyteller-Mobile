@@ -35,7 +35,7 @@ Conformément à l'article 13 du règlement (UE) 2016/679 du Parlement européen
 
 Les durées de conservation des signalements et des données d'achat sont indiquées aux sections 3 et 7. La conservation des données par les services choisis par l'Utilisateur est régie par les conditions de ceux-ci.
 
-Sur l'appareil, les livres, leur audio et leurs sous-titres, les traductions, les réglages et les dictionnaires de prononciation demeurent dans les dossiers propres à l'Application jusqu'à ce que l'Utilisateur les supprime ou désinstalle l'Application. Les clés d'accès sont stockées sous forme chiffrée au moyen de l'Android Keystore. La désinstallation de l'Application supprime toutes ces données, à l'exception des fichiers que l'Utilisateur a enregistrés à un autre emplacement au moyen de la fonction *Enregistrer sous…*.
+Sur l'appareil, les livres, leur audio et leurs sous-titres, les traductions, les réglages et les dictionnaires de prononciation demeurent dans les dossiers propres à l'Application jusqu'à ce que l'Utilisateur les supprime ou désinstalle l'Application. Les clés d'accès sont stockées sous forme chiffrée au moyen de l'Android Keystore. La désinstallation de l'Application supprime toutes ces données, à l'exception des fichiers que l'Utilisateur a enregistrés à un autre emplacement au moyen de la fonction *Enregistrer sous…* ou partagés avec d'autres applications au moyen de la fonction *Partager*.
 
 ## 5. Sauvegardes
 

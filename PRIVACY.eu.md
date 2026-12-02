@@ -35,7 +35,7 @@ Europako Parlamentuaren eta Kontseiluaren 2016ko apirilaren 27ko 2016/679 (EB) E
 
 Salaketen eta erosketa-datuen kontserbazio-epeak 3. eta 7. ataletan adierazten dira. Erabiltzaileak aukeratutako zerbitzuek egiten duten datuen kontserbazioa zerbitzu horien baldintzek arautzen dute.
 
-Gailuan, liburuak, haien audioa eta azpitituluak, itzulpenak, ezarpenak eta ahoskera-hiztegiak Aplikazioaren karpeta propioetan geratzen dira, Erabiltzaileak ezabatu arte edo Aplikazioa desinstalatu arte. Sarbide-gakoak zifratuta gordetzen dira Android Keystore bidez. Aplikazioa desinstalatzeak datu horiek guztiak ezabatzen ditu, Erabiltzaileak beste kokaleku batean *Gorde honela…* funtzioaren bidez gorde dituen fitxategiak izan ezik.
+Gailuan, liburuak, haien audioa eta azpitituluak, itzulpenak, ezarpenak eta ahoskera-hiztegiak Aplikazioaren karpeta propioetan geratzen dira, Erabiltzaileak ezabatu arte edo Aplikazioa desinstalatu arte. Sarbide-gakoak zifratuta gordetzen dira Android Keystore bidez. Aplikazioa desinstalatzeak datu horiek guztiak ezabatzen ditu, Erabiltzaileak beste kokaleku batean *Gorde honela…* funtzioaren bidez gorde dituen fitxategiak edo beste aplikazio batzuekin *Partekatu* funtzioaren bidez partekatu dituenak izan ezik.
 
 ## 5. Babeskopiak
 

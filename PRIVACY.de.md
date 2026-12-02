@@ -35,7 +35,7 @@ Gemäß Artikel 13 der Verordnung (EU) 2016/679 des Europäischen Parlaments und
 
 Die Speicherdauer der Meldungen und der Kaufdaten ist in den Abschnitten 3 und 7 angegeben. Die Speicherung von Daten durch die vom Nutzer gewählten Dienste richtet sich nach deren Bedingungen.
 
-Auf dem Gerät verbleiben die Bücher, deren Ton und Untertitel, die Übersetzungen, die Einstellungen und die Aussprachewörterbücher in den eigenen Ordnern der App, bis der Nutzer sie löscht oder die App deinstalliert. Die Zugangsschlüssel werden mithilfe des Android Keystore verschlüsselt gespeichert. Durch die Deinstallation der App werden alle diese Daten gelöscht, mit Ausnahme der Dateien, die der Nutzer mit der Funktion *Speichern unter…* an einem anderen Ort gespeichert hat.
+Auf dem Gerät verbleiben die Bücher, deren Ton und Untertitel, die Übersetzungen, die Einstellungen und die Aussprachewörterbücher in den eigenen Ordnern der App, bis der Nutzer sie löscht oder die App deinstalliert. Die Zugangsschlüssel werden mithilfe des Android Keystore verschlüsselt gespeichert. Durch die Deinstallation der App werden alle diese Daten gelöscht, mit Ausnahme der Dateien, die der Nutzer mit der Funktion *Speichern unter…* an einem anderen Ort gespeichert oder mit der Funktion *Teilen* mit anderen Apps geteilt hat.
 
 ## 5. Sicherungskopien
 

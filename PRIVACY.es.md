@@ -35,7 +35,7 @@ Por exigencia del artículo 13 del Reglamento (UE) 2016/679 del Parlamento Europ
 
 Los plazos de conservación de las denuncias y de los datos de la compra se indican en los apartados 3 y 7. La conservación de datos por parte de los servicios elegidos por el Usuario se rige por las condiciones de estos.
 
-En el dispositivo, los libros, su audio y sus subtítulos, las traducciones, los ajustes y los diccionarios de pronunciación permanecen en las carpetas propias de la Aplicación hasta que el Usuario los elimine o desinstale la Aplicación. Las claves de acceso se almacenan cifradas mediante el Android Keystore. La desinstalación de la Aplicación elimina todos estos datos, salvo los archivos que el Usuario haya guardado en otra ubicación mediante la función *Guardar como…*.
+En el dispositivo, los libros, su audio y sus subtítulos, las traducciones, los ajustes y los diccionarios de pronunciación permanecen en las carpetas propias de la Aplicación hasta que el Usuario los elimine o desinstale la Aplicación. Las claves de acceso se almacenan cifradas mediante el Android Keystore. La desinstalación de la Aplicación elimina todos estos datos, salvo los archivos que el Usuario haya guardado en otra ubicación mediante la función *Guardar como…* o haya compartido con otras aplicaciones mediante la función *Compartir*.
 
 ## 5. Copias de seguridad
 

@@ -35,7 +35,7 @@ Overeenkomstig artikel 13 van Verordening (EU) 2016/679 van het Europees Parleme
 
 De bewaartermijnen van de meldingen en van de aankoopgegevens zijn vermeld in de paragrafen 3 en 7. De bewaring van gegevens door de door de Gebruiker gekozen diensten wordt beheerst door de voorwaarden van die diensten.
 
-Op het apparaat blijven de boeken, hun audio en ondertitels, de vertalingen, de instellingen en de uitspraakwoordenboeken in de eigen mappen van de App staan totdat de Gebruiker ze verwijdert of de App de-installeert. De toegangssleutels worden versleuteld opgeslagen met behulp van de Android Keystore. Bij de-installatie van de App worden al deze gegevens verwijderd, behalve de bestanden die de Gebruiker met de functie *Opslaan als…* op een andere locatie heeft opgeslagen.
+Op het apparaat blijven de boeken, hun audio en ondertitels, de vertalingen, de instellingen en de uitspraakwoordenboeken in de eigen mappen van de App staan totdat de Gebruiker ze verwijdert of de App de-installeert. De toegangssleutels worden versleuteld opgeslagen met behulp van de Android Keystore. Bij de-installatie van de App worden al deze gegevens verwijderd, behalve de bestanden die de Gebruiker met de functie *Opslaan als…* op een andere locatie heeft opgeslagen of met de functie *Delen* met andere apps heeft gedeeld.
 
 ## 5. Back-ups
 

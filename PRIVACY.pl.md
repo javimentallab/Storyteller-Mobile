@@ -35,7 +35,7 @@ Zgodnie z art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 
 
 Okresy przechowywania zgłoszeń i danych dotyczących zakupu wskazano w punktach 3 i 7. Przechowywanie danych przez usługi wybrane przez Użytkownika podlega warunkom tych usług.
 
-Na urządzeniu książki, ich dźwięk i napisy, tłumaczenia, ustawienia i słowniki wymowy pozostają we własnych folderach Aplikacji do czasu, aż Użytkownik je usunie lub odinstaluje Aplikację. Klucze dostępu są przechowywane w postaci zaszyfrowanej za pomocą Android Keystore. Odinstalowanie Aplikacji powoduje usunięcie wszystkich tych danych, z wyjątkiem plików, które Użytkownik zapisał w innej lokalizacji za pomocą funkcji *Zapisz jako…*.
+Na urządzeniu książki, ich dźwięk i napisy, tłumaczenia, ustawienia i słowniki wymowy pozostają we własnych folderach Aplikacji do czasu, aż Użytkownik je usunie lub odinstaluje Aplikację. Klucze dostępu są przechowywane w postaci zaszyfrowanej za pomocą Android Keystore. Odinstalowanie Aplikacji powoduje usunięcie wszystkich tych danych, z wyjątkiem plików, które Użytkownik zapisał w innej lokalizacji za pomocą funkcji *Zapisz jako…* lub udostępnił innym aplikacjom za pomocą funkcji *Udostępnij*.
 
 ## 5. Kopie zapasowe
 

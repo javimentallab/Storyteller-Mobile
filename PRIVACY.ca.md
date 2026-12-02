@@ -35,7 +35,7 @@ D'acord amb el que exigeix l'article 13 del Reglament (UE) 2016/679 del Parlamen
 
 Els terminis de conservació de les denúncies i de les dades de compra s'indiquen als apartats 3 i 7. La conservació de dades per part dels serveis triats per l'Usuari es regeix per les condicions d'aquests.
 
-Al dispositiu, els llibres, el seu àudio i els seus subtítols, les traduccions, els ajustos i els diccionaris de pronunciació romanen a les carpetes pròpies de l'Aplicació fins que l'Usuari els elimini o desinstal·li l'Aplicació. Les claus d'accés s'emmagatzemen xifrades mitjançant l'Android Keystore. La desinstal·lació de l'Aplicació elimina totes aquestes dades, excepte els fitxers que l'Usuari hagi desat en una altra ubicació mitjançant la funció *Desa com a…*.
+Al dispositiu, els llibres, el seu àudio i els seus subtítols, les traduccions, els ajustos i els diccionaris de pronunciació romanen a les carpetes pròpies de l'Aplicació fins que l'Usuari els elimini o desinstal·li l'Aplicació. Les claus d'accés s'emmagatzemen xifrades mitjançant l'Android Keystore. La desinstal·lació de l'Aplicació elimina totes aquestes dades, excepte els fitxers que l'Usuari hagi desat en una altra ubicació mitjançant la funció *Desa com a…* o hagi compartit amb altres aplicacions mitjançant la funció *Comparteix*.
 
 ## 5. Còpies de seguretat
 

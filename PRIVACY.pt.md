@@ -35,7 +35,7 @@ Nos termos do artigo 13.º do Regulamento (UE) 2016/679 do Parlamento Europeu e 
 
 Os prazos de conservação das denúncias e dos dados de compra são indicados nas secções 3 e 7. A conservação de dados por parte dos serviços escolhidos pelo Utilizador rege-se pelos termos destes.
 
-No dispositivo, os livros, o respetivo áudio e as respetivas legendas, as traduções, as definições e os dicionários de pronúncia permanecem nas pastas próprias da Aplicação até que o Utilizador os apague ou desinstale a Aplicação. As chaves de acesso são armazenadas cifradas através do Android Keystore. A desinstalação da Aplicação apaga todos estes dados, salvo os ficheiros que o Utilizador tenha guardado noutra localização através da função *Salvar como…*.
+No dispositivo, os livros, o respetivo áudio e as respetivas legendas, as traduções, as definições e os dicionários de pronúncia permanecem nas pastas próprias da Aplicação até que o Utilizador os apague ou desinstale a Aplicação. As chaves de acesso são armazenadas cifradas através do Android Keystore. A desinstalação da Aplicação apaga todos estes dados, salvo os ficheiros que o Utilizador tenha guardado noutra localização através da função *Salvar como…* ou partilhado com outras aplicações através da função *Compartilhar*.
 
 ## 5. Cópias de segurança
 
