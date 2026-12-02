@@ -7,10 +7,11 @@
 </p>
 
 <p align="center">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Player with synced subtitles" width="180">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Library" width="180">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" alt="Translate a document" width="180">
-  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" alt="Models" width="180">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/1.png" alt="Player with synced subtitles" width="150">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/2.png" alt="Library" width="150">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/5.png" alt="Share a book" width="150">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/3.png" alt="Translate a document" width="150">
+  <img src="fastlane/metadata/android/en-US/images/phoneScreenshots/4.png" alt="Models" width="150">
 </p>
 
 Android app that turns an **EPUB into a narrated audiobook** with a neural voice and plays it with
