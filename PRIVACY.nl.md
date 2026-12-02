@@ -6,7 +6,7 @@
 
 ## 1. Verwerkingsverantwoordelijke en toepassingsgebied
 
-De applicatie Storyteller Mobile (de “App”) wordt op Google Play gepubliceerd door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”), onder de ontwikkelaarsnaam javimentallab. De Aanbieder is de verwerkingsverantwoordelijke voor de in de paragrafen 3 en 7 bedoelde persoonsgegevens, en de Gebruiker kan contact opnemen met de Aanbieder via jotacomyn@gmail.com. De App heeft geen gebruikersaccounts, advertenties, analysetools, systemen voor crashrapportage of eigen server.
+De applicatie Storyteller Mobile (de “App”) wordt op Google Play, Huawei AppGallery en ONE store (samen de “Stores”) gepubliceerd door Javier Comyn Pérez, met adres te calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (de “Aanbieder”), onder de ontwikkelaarsnaam javimentallab. De Aanbieder is de verwerkingsverantwoordelijke voor de in de paragrafen 3 en 7 bedoelde persoonsgegevens, en de Gebruiker kan contact opnemen met de Aanbieder via jotacomyn@gmail.com. De App heeft geen gebruikersaccounts, advertenties, analysetools, systemen voor crashrapportage of eigen server.
 
 ## 2. Gegevens die buiten het apparaat worden doorgegeven
 
@@ -45,11 +45,11 @@ De back-up in de cloud van Android is voor deze App uitgeschakeld. Op sommige ap
 
 ## 6. Machtigingen
 
-Vanaf Android 13 vraagt de App de Gebruiker om de machtiging voor meldingen, die zij gebruikt om te informeren over de voortgang van elke bewerking en over de voltooiing ervan. De overige machtigingen die de App gebruikt, worden bij de installatie verleend en staan vermeld op haar pagina op Google Play.
+Vanaf Android 13 vraagt de App de Gebruiker om de machtiging voor meldingen, die zij gebruikt om te informeren over de voortgang van elke bewerking en over de voltooiing ervan. De overige machtigingen die de App gebruikt, worden bij de installatie verleend en staan vermeld op haar pagina in elk van de Stores.
 
 ## 7. Aankoopgegevens
 
-De App wordt aangekocht via Google Play, dat de betaling afhandelt overeenkomstig zijn eigen voorwaarden en privacybeleid. De Aanbieder ontvangt de betaalgegevens van de Gebruiker niet. Voor elke bestelling verstrekt Google aan de Aanbieder beperkte gegevens, zoals het bestelnummer, de datum, het bedrag en het land van de koper.
+De App wordt aangekocht via een van de Stores, die de betaling afhandelt overeenkomstig zijn eigen voorwaarden en privacybeleid. De Aanbieder ontvangt de betaalgegevens van de Gebruiker niet. Voor elke bestelling verstrekt de betrokken Store aan de Aanbieder beperkte gegevens, zoals het bestelnummer, de datum, het bedrag en het land van de koper.
 
 Overeenkomstig artikel 13 van Verordening (EU) 2016/679 van het Europees Parlement en de Raad van 27 april 2016 (algemene verordening gegevensbescherming) wordt de volgende informatie verstrekt:
 

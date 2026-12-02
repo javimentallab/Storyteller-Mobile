@@ -6,7 +6,7 @@
 
 ## 1. Responsable do tratamento e ámbito
 
-A aplicación Storyteller Mobile (a «Aplicación») é publicada en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refiren os apartados 3 e 7, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com. A Aplicación non dispón de contas de usuario, publicidade, ferramentas de analítica, sistemas de informes de erros nin servidor propio.
+A aplicación Storyteller Mobile (a «Aplicación») é publicada en Google Play, Huawei AppGallery e ONE store (conxuntamente, as «Tendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Prestador»), baixo o nome de desenvolvedor javimentallab. O Prestador é o responsable do tratamento dos datos persoais a que se refiren os apartados 3 e 7, e o Usuario pode contactar co Prestador no enderezo jotacomyn@gmail.com. A Aplicación non dispón de contas de usuario, publicidade, ferramentas de analítica, sistemas de informes de erros nin servidor propio.
 
 ## 2. Datos que se transmiten fóra do dispositivo
 
@@ -45,11 +45,11 @@ A copia de seguranza na nube de Android está desactivada para esta Aplicación.
 
 ## 6. Permisos
 
-A partir de Android 13, a Aplicación solicita ao Usuario o permiso de notificacións, que utiliza para informar do progreso de cada operación e da súa finalización. Os demais permisos que utiliza a Aplicación concédense ao instalala e figuran na súa ficha de Google Play.
+A partir de Android 13, a Aplicación solicita ao Usuario o permiso de notificacións, que utiliza para informar do progreso de cada operación e da súa finalización. Os demais permisos que utiliza a Aplicación concédense ao instalala e figuran na súa ficha de cada unha das Tendas.
 
 ## 7. Datos de compra
 
-A Aplicación adquírese a través de Google Play, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, Google facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
+A Aplicación adquírese a través dunha das Tendas, que xestiona o pagamento conforme ás súas propias condicións e á súa política de privacidade. O Prestador non recibe os datos de pagamento do Usuario. Por cada pedido, a Tenda correspondente facilita ao Prestador datos limitados, como o número de pedido, a data, o importe e o país do comprador.
 
 Conforme ao exixido polo artigo 13 do Regulamento (UE) 2016/679 do Parlamento Europeo e do Consello, do 27 de abril de 2016 (Regulamento xeral de protección de datos), facilítase a seguinte información:
 

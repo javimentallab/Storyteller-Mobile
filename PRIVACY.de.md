@@ -6,7 +6,7 @@
 
 ## 1. Verantwortlicher und Geltungsbereich
 
-Die Anwendung Storyteller Mobile (die „App“) wird auf Google Play von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), unter dem Entwicklernamen javimentallab veröffentlicht. Der Anbieter ist der Verantwortliche für die in den Abschnitten 3 und 7 genannten personenbezogenen Daten, und der Nutzer kann den Anbieter unter jotacomyn@gmail.com kontaktieren. Die App verfügt weder über Nutzerkonten noch über Werbung, Analysewerkzeuge, Systeme zur Absturzberichterstattung oder einen eigenen Server.
+Die Anwendung Storyteller Mobile (die „App“) wird auf Google Play, Huawei AppGallery und ONE store (zusammen die „Stores“) von Javier Comyn Pérez, mit Anschrift calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (der „Anbieter“), unter dem Entwicklernamen javimentallab veröffentlicht. Der Anbieter ist der Verantwortliche für die in den Abschnitten 3 und 7 genannten personenbezogenen Daten, und der Nutzer kann den Anbieter unter jotacomyn@gmail.com kontaktieren. Die App verfügt weder über Nutzerkonten noch über Werbung, Analysewerkzeuge, Systeme zur Absturzberichterstattung oder einen eigenen Server.
 
 ## 2. Vom Gerät nach außen übermittelte Daten
 
@@ -45,11 +45,11 @@ Die Android-Cloud-Sicherung ist für diese App deaktiviert. Auf einigen Geräten
 
 ## 6. Berechtigungen
 
-Ab Android 13 fordert die App vom Nutzer die Berechtigung für Benachrichtigungen an, die sie verwendet, um über den Fortschritt jedes Vorgangs und dessen Abschluss zu informieren. Die übrigen von der App verwendeten Berechtigungen werden bei der Installation erteilt und sind auf ihrer Seite bei Google Play aufgeführt.
+Ab Android 13 fordert die App vom Nutzer die Berechtigung für Benachrichtigungen an, die sie verwendet, um über den Fortschritt jedes Vorgangs und dessen Abschluss zu informieren. Die übrigen von der App verwendeten Berechtigungen werden bei der Installation erteilt und sind auf ihrer Seite in jedem der Stores aufgeführt.
 
 ## 7. Kaufdaten
 
-Die App wird über Google Play erworben, das die Zahlung nach seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung abwickelt. Der Anbieter erhält die Zahlungsdaten des Nutzers nicht. Zu jeder Bestellung stellt Google dem Anbieter begrenzte Daten zur Verfügung, etwa die Bestellnummer, das Datum, den Betrag und das Land des Käufers.
+Die App wird über einen der Stores erworben, der die Zahlung nach seinen eigenen Bedingungen und seiner eigenen Datenschutzerklärung abwickelt. Der Anbieter erhält die Zahlungsdaten des Nutzers nicht. Zu jeder Bestellung stellt der jeweilige Store dem Anbieter begrenzte Daten zur Verfügung, etwa die Bestellnummer, das Datum, den Betrag und das Land des Käufers.
 
 Gemäß Artikel 13 der Verordnung (EU) 2016/679 des Europäischen Parlaments und des Rates vom 27. April 2016 (Datenschutz-Grundverordnung) werden folgende Informationen bereitgestellt:
 

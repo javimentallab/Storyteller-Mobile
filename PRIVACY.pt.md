@@ -6,7 +6,7 @@
 
 ## 1. Responsável pelo tratamento e âmbito
 
-A aplicação Storyteller Mobile (a «Aplicação») é publicada no Google Play por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»), sob o nome de programador javimentallab. O Fornecedor é o responsável pelo tratamento dos dados pessoais a que se referem as secções 3 e 7, podendo o Utilizador contactá-lo através de jotacomyn@gmail.com. A Aplicação não dispõe de contas de utilizador, publicidade, ferramentas de análise, sistemas de comunicação de falhas nem servidor próprio.
+A aplicação Storyteller Mobile (a «Aplicação») é publicada no Google Play, na Huawei AppGallery e na ONE store (conjuntamente, as «Lojas») por Javier Comyn Pérez, com domicílio em calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (o «Fornecedor»), sob o nome de programador javimentallab. O Fornecedor é o responsável pelo tratamento dos dados pessoais a que se referem as secções 3 e 7, podendo o Utilizador contactá-lo através de jotacomyn@gmail.com. A Aplicação não dispõe de contas de utilizador, publicidade, ferramentas de análise, sistemas de comunicação de falhas nem servidor próprio.
 
 ## 2. Dados transmitidos para fora do dispositivo
 
@@ -45,11 +45,11 @@ A cópia de segurança na nuvem do Android está desativada para esta Aplicaçã
 
 ## 6. Permissões
 
-A partir do Android 13, a Aplicação solicita ao Utilizador a permissão de notificações, que utiliza para informar do progresso de cada operação e da sua conclusão. As restantes permissões utilizadas pela Aplicação são concedidas aquando da sua instalação e constam da respetiva ficha no Google Play.
+A partir do Android 13, a Aplicação solicita ao Utilizador a permissão de notificações, que utiliza para informar do progresso de cada operação e da sua conclusão. As restantes permissões utilizadas pela Aplicação são concedidas aquando da sua instalação e constam da respetiva ficha em cada uma das Lojas.
 
 ## 7. Dados de compra
 
-A Aplicação é adquirida através do Google Play, que gere o pagamento ao abrigo dos seus próprios termos e da sua própria política de privacidade. O Fornecedor não recebe os dados de pagamento do Utilizador. Relativamente a cada encomenda, a Google fornece ao Fornecedor dados limitados, tais como o número da encomenda, a data, o montante e o país do comprador.
+A Aplicação é adquirida através de uma das Lojas, que gere o pagamento ao abrigo dos seus próprios termos e da sua própria política de privacidade. O Fornecedor não recebe os dados de pagamento do Utilizador. Relativamente a cada encomenda, a Loja correspondente fornece ao Fornecedor dados limitados, tais como o número da encomenda, a data, o montante e o país do comprador.
 
 Nos termos do artigo 13.º do Regulamento (UE) 2016/679 do Parlamento Europeu e do Conselho, de 27 de abril de 2016 (Regulamento Geral sobre a Proteção de Dados), são prestadas as seguintes informações:
 

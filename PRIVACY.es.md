@@ -6,7 +6,7 @@
 
 ## 1. Responsable del tratamiento y ámbito
 
-La aplicación Storyteller Mobile (en adelante, «la Aplicación») se publica en Google Play por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»), con el nombre de desarrollador javimentallab. El Titular es el responsable del tratamiento de los datos personales a que se refieren los apartados 3 y 7, y el Usuario puede dirigirse a él en jotacomyn@gmail.com. La Aplicación no dispone de cuentas de usuario, publicidad, herramientas de analítica, sistemas de informe de fallos ni servidor propio.
+La aplicación Storyteller Mobile (en adelante, «la Aplicación») se publica en Google Play, Huawei AppGallery y ONE store (en adelante, conjuntamente, «las Tiendas») por Javier Comyn Pérez, con domicilio en calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (en adelante, «el Titular»), con el nombre de desarrollador javimentallab. El Titular es el responsable del tratamiento de los datos personales a que se refieren los apartados 3 y 7, y el Usuario puede dirigirse a él en jotacomyn@gmail.com. La Aplicación no dispone de cuentas de usuario, publicidad, herramientas de analítica, sistemas de informe de fallos ni servidor propio.
 
 ## 2. Datos que se transmiten fuera del dispositivo
 
@@ -45,11 +45,11 @@ La copia de seguridad en la nube de Android está desactivada para esta Aplicaci
 
 ## 6. Permisos
 
-A partir de Android 13, la Aplicación solicita al Usuario el permiso de notificaciones, que utiliza para informar del progreso de cada operación y de su finalización. Los demás permisos que utiliza la Aplicación se conceden al instalarla y figuran en su ficha de Google Play.
+A partir de Android 13, la Aplicación solicita al Usuario el permiso de notificaciones, que utiliza para informar del progreso de cada operación y de su finalización. Los demás permisos que utiliza la Aplicación se conceden al instalarla y figuran en su ficha de cada una de las Tiendas.
 
 ## 7. Datos de la compra
 
-La compra de la Aplicación se realiza a través de Google Play, que gestiona el pago conforme a sus propias condiciones y a su política de privacidad. El Titular no recibe los datos de pago del Usuario. De cada pedido, Google facilita al Titular datos limitados, como el número de pedido, la fecha, el importe y el país del comprador.
+La compra de la Aplicación se realiza a través de una de las Tiendas, que gestiona el pago conforme a sus propias condiciones y a su política de privacidad. El Titular no recibe los datos de pago del Usuario. De cada pedido, la Tienda correspondiente facilita al Titular datos limitados, como el número de pedido, la fecha, el importe y el país del comprador.
 
 Por exigencia del artículo 13 del Reglamento (UE) 2016/679 del Parlamento Europeo y del Consejo, de 27 de abril de 2016, General de Protección de Datos, se señala lo siguiente:
 

@@ -6,7 +6,7 @@
 
 ## 1. Data controller and scope
 
-The Storyteller Mobile application (the "App") is published on Google Play by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"), under the developer name javimentallab. The Provider is the controller of the personal data referred to in sections 3 and 7, and the User may contact the Provider at jotacomyn@gmail.com. The App has no user accounts, advertising, analytics tools, crash reporting systems or server of its own.
+The Storyteller Mobile application (the "App") is published on Google Play, Huawei AppGallery and ONE store (collectively, the "Stores") by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"), under the developer name javimentallab. The Provider is the controller of the personal data referred to in sections 3 and 7, and the User may contact the Provider at jotacomyn@gmail.com. The App has no user accounts, advertising, analytics tools, crash reporting systems or server of its own.
 
 ## 2. Data transmitted outside the device
 
@@ -45,11 +45,11 @@ Android cloud backup is disabled for this App. On some devices, when moving to a
 
 ## 6. Permissions
 
-From Android 13 onwards, the App asks the User for the notifications permission, which it uses to report the progress of each operation and its completion. The other permissions used by the App are granted when it is installed and are listed on its Google Play page.
+From Android 13 onwards, the App asks the User for the notifications permission, which it uses to report the progress of each operation and its completion. The other permissions used by the App are granted when it is installed and are listed on its page in each of the Stores.
 
 ## 7. Purchase data
 
-The App is purchased through Google Play, which handles the payment under its own terms and privacy policy. The Provider does not receive the User's payment details. For each order, Google provides the Provider with limited data, such as the order number, the date, the amount and the buyer's country.
+The App is purchased through one of the Stores, which handles the payment under its own terms and privacy policy. The Provider does not receive the User's payment details. For each order, the relevant Store provides the Provider with limited data, such as the order number, the date, the amount and the buyer's country.
 
 As required by Article 13 of Regulation (EU) 2016/679 of the European Parliament and of the Council of 27 April 2016 (General Data Protection Regulation), the following information is provided:
 

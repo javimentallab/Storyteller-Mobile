@@ -1,12 +1,12 @@
-# General terms of use — Storyteller Mobile (version distributed on Google Play)
+# General terms of use — Storyteller Mobile (version distributed on Google Play, Huawei AppGallery and ONE store)
 
 *Last updated: 2 December 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identification of the Provider.** The Storyteller Mobile application (the "App") is offered on Google Play by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"). Any communication regarding these terms may be addressed to the Provider at jotacomyn@gmail.com or at https://github.com/javimentallab/Storyteller-Mobile/issues.
+**1. Identification of the Provider.** The Storyteller Mobile application (the "App") is offered on Google Play, Huawei AppGallery and ONE store (collectively, the "Stores") by Javier Comyn Pérez, with address at calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (the "Provider"). Any communication regarding these terms may be addressed to the Provider at jotacomyn@gmail.com or at https://github.com/javimentallab/Storyteller-Mobile/issues.
 
-**2. Purpose and licence.** These terms govern the use of the App distributed through Google Play. Purchasing the App grants the User a licence, for a one-off payment, to use it on the User's devices, to the extent permitted by Google Play. The source code of the App is distributed separately under the PolyForm Noncommercial 1.0.0 licence. Purchasing the App grants no rights over its source code. These terms apply only to the version distributed through Google Play.
+**2. Purpose and licence.** These terms govern the use of the App distributed through the Stores. Purchasing the App grants the User a licence, for a one-off payment, to use it on the User's devices, to the extent permitted by the Store where the User purchased the App. The source code of the App is distributed separately under the PolyForm Noncommercial 1.0.0 licence. Purchasing the App grants no rights over its source code. These terms apply only to the version distributed through the Stores.
 
 **3. Third-party services.** The App does not include any model or service. To narrate, transcribe or translate, the User needs a service of the User's own or an account with a public service. Such services are governed by their own terms and prices; the User contracts directly with their providers and bears any costs arising from their use. The Provider does not control such services, which may change or cease to be compatible with the App.
 
@@ -16,7 +16,7 @@
 
 **6. Reports.** The *Report content* function of the App allows the User to notify the Provider of generated content that the User considers offensive or of any misuse.
 
-**7. Refunds and consumer rights.** Purchases and refunds are handled by Google Play under its own policies. Nothing in these terms limits the rights granted to the User as a consumer by the law of the User's country of residence, including, where applicable, the legal guarantee for digital content.
+**7. Refunds and consumer rights.** Purchases and refunds are handled by the Store where the User purchased the App, under its own policies. Nothing in these terms limits the rights granted to the User as a consumer by the law of the User's country of residence, including, where applicable, the legal guarantee for digital content.
 
 **8. Liability.** To the extent permitted by law, the Provider shall not be liable for indirect damage, or for damage caused by third-party services chosen by the User. The Provider is liable for damages in accordance with the legislation in force in Spain, in particular articles 1101 and 1902 of the Spanish Civil Code.
 

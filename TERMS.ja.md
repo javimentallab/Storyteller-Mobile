@@ -1,12 +1,12 @@
-# 一般利用規約 — Storyteller Mobile（Google Play で配布される版）
+# 一般利用規約 — Storyteller Mobile（Google Play、Huawei AppGallery 及び ONE store で配布される版）
 
 *最終更新日：2026年12月2日*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. 提供者の表示。** アプリケーション Storyteller Mobile（以下「本アプリ」という。）は、Javier Comyn Pérez（住所：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España。以下「提供者」という。）が Google Play において提供するものである。本規約に関する連絡は、jotacomyn@gmail.com 宛てに、又は https://github.com/javimentallab/Storyteller-Mobile/issues を通じて、提供者に対して行うことができる。
+**1. 提供者の表示。** アプリケーション Storyteller Mobile（以下「本アプリ」という。）は、Javier Comyn Pérez（住所：calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España。以下「提供者」という。）が Google Play、Huawei AppGallery 及び ONE store（以下「ストア」と総称する。）において提供するものである。本規約に関する連絡は、jotacomyn@gmail.com 宛てに、又は https://github.com/javimentallab/Storyteller-Mobile/issues を通じて、提供者に対して行うことができる。
 
-**2. 目的及びライセンス。** 本規約は、Google Play を通じて配布される本アプリの使用について定めるものである。本アプリの取得は、一回限りの支払により、利用者の端末において、Google Play が認める条件で本アプリを使用するライセンスを利用者に付与する。本アプリのソースコードは、PolyForm Noncommercial 1.0.0 ライセンスの下で別途配布されている。本アプリの取得は、そのソースコードに関するいかなる権利も付与しない。本規約は、Google Play で配布される版にのみ適用される。
+**2. 目的及びライセンス。** 本規約は、ストアを通じて配布される本アプリの使用について定めるものである。本アプリの取得は、一回限りの支払により、利用者の端末において、利用者が本アプリを取得したストアが認める条件で本アプリを使用するライセンスを利用者に付与する。本アプリのソースコードは、PolyForm Noncommercial 1.0.0 ライセンスの下で別途配布されている。本アプリの取得は、そのソースコードに関するいかなる権利も付与しない。本規約は、ストアで配布される版にのみ適用される。
 
 **3. 第三者のサービス。** 本アプリは、いかなるモデルもサービスも含まない。朗読、文字起こし又は翻訳を行うためには、利用者は、自己のサービス又は公開サービスのアカウントを必要とする。これらのサービスは、それぞれの利用規約及び料金に従う。利用者は、その事業者と直接契約し、その使用から生じる費用を負担する。提供者は、これらのサービスを管理しておらず、これらのサービスは、変更され、又は本アプリとの互換性を失うことがある。
 
@@ -16,7 +16,7 @@
 
 **6. 報告。** 本アプリの「コンテンツを報告」機能により、利用者は、不快であると考える生成コンテンツ又はあらゆる不正利用を提供者に通知することができる。
 
-**7. 返金及び消費者の権利。** 購入及び返金は、Google Play が自らのポリシーに基づいて管理する。本規約のいかなる定めも、利用者の居住国の法令が消費者としての利用者に認める権利（該当する場合には、デジタルコンテンツに関する法定保証を含む。）を制限するものではない。
+**7. 返金及び消費者の権利。** 購入及び返金は、利用者が本アプリを取得したストアが自らのポリシーに基づいて管理する。本規約のいかなる定めも、利用者の居住国の法令が消費者としての利用者に認める権利（該当する場合には、デジタルコンテンツに関する法定保証を含む。）を制限するものではない。
 
 **8. 責任。** 法令により認められる範囲において、提供者は、間接損害についても、利用者が選択した第三者のサービスにより生じた損害についても、責任を負わない。提供者は、スペインの現行法令、特にスペイン民法第1101条及び第1902条に基づき、損害賠償の責任を負う。
 

@@ -6,7 +6,7 @@
 
 ## 1. Administrator danych i zakres zastosowania
 
-Wydawcą aplikacji Storyteller Mobile („Aplikacja”) w Google Play jest Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”), działający pod nazwą dewelopera javimentallab. Dostawca jest administratorem danych osobowych, o których mowa w punktach 3 i 7, a Użytkownik może skontaktować się z Dostawcą pod adresem jotacomyn@gmail.com. Aplikacja nie posiada kont użytkowników, reklam, narzędzi analitycznych, systemów raportowania awarii ani własnego serwera.
+Wydawcą aplikacji Storyteller Mobile („Aplikacja”) w Google Play, Huawei AppGallery i ONE store (łącznie „Sklepy”) jest Javier Comyn Pérez, adres: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España („Dostawca”), działający pod nazwą dewelopera javimentallab. Dostawca jest administratorem danych osobowych, o których mowa w punktach 3 i 7, a Użytkownik może skontaktować się z Dostawcą pod adresem jotacomyn@gmail.com. Aplikacja nie posiada kont użytkowników, reklam, narzędzi analitycznych, systemów raportowania awarii ani własnego serwera.
 
 ## 2. Dane przekazywane poza urządzenie
 
@@ -45,11 +45,11 @@ Kopia zapasowa w chmurze systemu Android jest wyłączona dla tej Aplikacji. Na 
 
 ## 6. Uprawnienia
 
-Począwszy od systemu Android 13 Aplikacja prosi Użytkownika o uprawnienie do powiadomień, z którego korzysta, aby informować o postępie każdej operacji i o jej zakończeniu. Pozostałe uprawnienia używane przez Aplikację są przyznawane podczas jej instalacji i wymienione na jej stronie w Google Play.
+Począwszy od systemu Android 13 Aplikacja prosi Użytkownika o uprawnienie do powiadomień, z którego korzysta, aby informować o postępie każdej operacji i o jej zakończeniu. Pozostałe uprawnienia używane przez Aplikację są przyznawane podczas jej instalacji i wymienione na jej stronie w każdym ze Sklepów.
 
 ## 7. Dane dotyczące zakupu
 
-Aplikację nabywa się za pośrednictwem serwisu Google Play, który obsługuje płatność na podstawie własnych warunków i własnej polityki prywatności. Dostawca nie otrzymuje danych płatniczych Użytkownika. W odniesieniu do każdego zamówienia Google przekazuje Dostawcy ograniczony zakres danych, takich jak numer zamówienia, data, kwota i kraj nabywcy.
+Aplikację nabywa się za pośrednictwem jednego ze Sklepów, który obsługuje płatność na podstawie własnych warunków i własnej polityki prywatności. Dostawca nie otrzymuje danych płatniczych Użytkownika. W odniesieniu do każdego zamówienia właściwy Sklep przekazuje Dostawcy ograniczony zakres danych, takich jak numer zamówienia, data, kwota i kraj nabywcy.
 
 Zgodnie z art. 13 rozporządzenia Parlamentu Europejskiego i Rady (UE) 2016/679 z dnia 27 kwietnia 2016 r. (ogólne rozporządzenie o ochronie danych) podaje się następujące informacje:
 

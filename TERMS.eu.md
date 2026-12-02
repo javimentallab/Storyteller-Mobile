@@ -1,12 +1,12 @@
-# Erabilera-baldintza orokorrak — Storyteller Mobile (Google Play plataforman banatutako bertsioa)
+# Erabilera-baldintza orokorrak — Storyteller Mobile (Google Play, Huawei AppGallery eta ONE store plataformetan banatutako bertsioa)
 
 *Azken eguneratzea: 2026ko abenduaren 2a*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Hornitzailearen identifikazioa.** Storyteller Mobile aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») eskaintzen du Google Play plataforman; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Baldintza hauei buruzko edozein komunikazio Hornitzaileari bidal dakioke jotacomyn@gmail.com helbidera edo https://github.com/javimentallab/Storyteller-Mobile/issues helbidearen bidez.
+**1. Hornitzailearen identifikazioa.** Storyteller Mobile aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») eskaintzen du Google Play, Huawei AppGallery eta ONE store plataformetan (batera, «Dendak»); haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Baldintza hauei buruzko edozein komunikazio Hornitzaileari bidal dakioke jotacomyn@gmail.com helbidera edo https://github.com/javimentallab/Storyteller-Mobile/issues helbidearen bidez.
 
-**2. Xedea eta lizentzia.** Baldintza hauek Google Play bidez banatutako Aplikazioaren erabilera arautzen dute. Aplikazioa eskuratzeak erabilera-lizentzia bat ematen dio Erabiltzaileari, ordainketa bakar baten bidez, haren gailuetan eta Google Playk baimentzen dituen baldintzetan. Aplikazioaren iturburu-kodea bereizita banatzen da, PolyForm Noncommercial 1.0.0 lizentziapean. Aplikazioa eskuratzeak ez du haren iturburu-kodearen gaineko eskubiderik ematen. Baldintza hauek Google Play plataforman banatutako bertsioari soilik aplikatzen zaizkio.
+**2. Xedea eta lizentzia.** Baldintza hauek Denden bidez banatutako Aplikazioaren erabilera arautzen dute. Aplikazioa eskuratzeak erabilera-lizentzia bat ematen dio Erabiltzaileari, ordainketa bakar baten bidez, haren gailuetan eta Erabiltzaileak Aplikazioa eskuratzeko erabili duen Dendak baimentzen dituen baldintzetan. Aplikazioaren iturburu-kodea bereizita banatzen da, PolyForm Noncommercial 1.0.0 lizentziapean. Aplikazioa eskuratzeak ez du haren iturburu-kodearen gaineko eskubiderik ematen. Baldintza hauek Dendetan banatutako bertsioari soilik aplikatzen zaizkio.
 
 **3. Hirugarrenen zerbitzuak.** Aplikazioak ez du inolako eredurik ezta zerbitzurik ere. Narratzeko, transkribatzeko edo itzultzeko, Erabiltzaileak zerbitzu propio bat edo zerbitzu publiko bateko kontu bat behar du. Zerbitzu horiek beren baldintzen eta tarifen arabera arautzen dira; Erabiltzaileak zuzenean kontratatzen du haien emaileekin eta bere gain hartzen ditu haien erabileratik eratorritako kostuak. Hornitzaileak ez ditu zerbitzu horiek kontrolatzen, eta zerbitzuok aldatu egin daitezke edo Aplikazioarekin bateragarri izateari utzi.
 
@@ -16,7 +16,7 @@
 
 **6. Salaketak.** Aplikazioaren «Salatu edukia» funtzioak aukera ematen dio Erabiltzaileari iraingarritzat jotzen duen sortutako edukiaren edo edozein erabilera desegokiren berri emateko Hornitzaileari.
 
-**7. Itzulketak eta kontsumitzailearen eskubideak.** Erosketak eta itzulketak Google Playk kudeatzen ditu, bere politika propioen arabera. Baldintza hauetan xedatutako ezerk ez ditu mugatzen Erabiltzailearen bizileku-herrialdeko legeriak kontsumitzaile gisa aitortzen dizkion eskubideak, horien artean, hala badagokio, eduki digitalen legezko bermea.
+**7. Itzulketak eta kontsumitzailearen eskubideak.** Erosketak eta itzulketak Erabiltzaileak Aplikazioa eskuratzeko erabili duen Dendak kudeatzen ditu, bere politika propioen arabera. Baldintza hauetan xedatutako ezerk ez ditu mugatzen Erabiltzailearen bizileku-herrialdeko legeriak kontsumitzaile gisa aitortzen dizkion eskubideak, horien artean, hala badagokio, eduki digitalen legezko bermea.
 
 **8. Erantzukizuna.** Legeak baimentzen duen neurrian, Hornitzailea ez da zeharkako kalteen erantzule, ezta Erabiltzaileak aukeratutako hirugarrenen zerbitzuek eragindako kalteen erantzule ere. Hornitzailea kalte-galeren erantzule da Espainian indarrean dagoen legeriaren arabera, bereziki Espainiako Kode Zibilaren 1101. eta 1902. artikuluen arabera.
 

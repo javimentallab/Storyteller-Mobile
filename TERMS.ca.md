@@ -1,12 +1,12 @@
-# Condicions generals d'ús — Storyteller Mobile (versió distribuïda a Google Play)
+# Condicions generals d'ús — Storyteller Mobile (versió distribuïda a Google Play, Huawei AppGallery i ONE store)
 
 *Última actualització: 2 de desembre de 2026*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. Identificació del Prestador.** L'aplicació Storyteller Mobile (l'«Aplicació») és oferta a Google Play per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»). Qualsevol comunicació relativa a aquestes condicions es podrà adreçar al Prestador a jotacomyn@gmail.com o a través de https://github.com/javimentallab/Storyteller-Mobile/issues.
+**1. Identificació del Prestador.** L'aplicació Storyteller Mobile (l'«Aplicació») és oferta a Google Play, Huawei AppGallery i ONE store (conjuntament, les «Botigues») per Javier Comyn Pérez, amb domicili a calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España (el «Prestador»). Qualsevol comunicació relativa a aquestes condicions es podrà adreçar al Prestador a jotacomyn@gmail.com o a través de https://github.com/javimentallab/Storyteller-Mobile/issues.
 
-**2. Objecte i llicència.** Les presents condicions regulen l'ús de l'Aplicació distribuïda a través de Google Play. La seva adquisició atorga a l'Usuari una llicència d'ús, mitjançant pagament únic, als seus dispositius i en els termes que permeti Google Play. El codi font de l'Aplicació es distribueix per separat sota llicència PolyForm Noncommercial 1.0.0. L'adquisició de l'Aplicació no atorga drets sobre el seu codi font. Aquestes condicions s'apliquen únicament a la versió distribuïda a Google Play.
+**2. Objecte i llicència.** Les presents condicions regulen l'ús de l'Aplicació distribuïda a través de les Botigues. La seva adquisició atorga a l'Usuari una llicència d'ús, mitjançant pagament únic, als seus dispositius i en els termes que permeti la Botiga on l'hagi adquirida. El codi font de l'Aplicació es distribueix per separat sota llicència PolyForm Noncommercial 1.0.0. L'adquisició de l'Aplicació no atorga drets sobre el seu codi font. Aquestes condicions s'apliquen únicament a la versió distribuïda a les Botigues.
 
 **3. Serveis de tercers.** L'Aplicació no inclou cap model ni servei. Per narrar, transcriure o traduir, l'Usuari necessita un servei propi o un compte en un servei públic. Aquests serveis es regeixen per les seves pròpies condicions i tarifes; l'Usuari contracta directament amb els seus proveïdors i assumeix els costos que es derivin del seu ús. El Prestador no controla aquests serveis, que es poden modificar o deixar de ser compatibles amb l'Aplicació.
 
@@ -16,7 +16,7 @@
 
 **6. Denúncies.** La funció «Denuncia contingut» de l'Aplicació permet a l'Usuari comunicar al Prestador el contingut generat que consideri ofensiu o qualsevol ús indegut.
 
-**7. Reemborsaments i drets del consumidor.** Les compres i els reemborsaments són gestionats per Google Play d'acord amb les seves pròpies polítiques. Res del que es disposa en aquestes condicions no limita els drets que la legislació del país de residència de l'Usuari li reconeix com a consumidor, inclosa, quan escaigui, la garantia legal dels continguts digitals.
+**7. Reemborsaments i drets del consumidor.** Les compres i els reemborsaments són gestionats per la Botiga on l'Usuari hagi adquirit l'Aplicació, d'acord amb les seves pròpies polítiques. Res del que es disposa en aquestes condicions no limita els drets que la legislació del país de residència de l'Usuari li reconeix com a consumidor, inclosa, quan escaigui, la garantia legal dels continguts digitals.
 
 **8. Responsabilitat.** En la mesura permesa per la llei, el Prestador no respon dels danys indirectes ni dels causats pels serveis de tercers triats per l'Usuari. El Prestador respon dels danys i perjudicis d'acord amb la legislació vigent a Espanya, en particular els articles 1101 i 1902 del Codi civil espanyol.
 

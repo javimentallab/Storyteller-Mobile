@@ -1,12 +1,12 @@
-# 일반 이용약관 — Storyteller Mobile (Google Play 배포 버전)
+# 일반 이용약관 — Storyteller Mobile (Google Play, Huawei AppGallery 및 ONE store 배포 버전)
 
 *최종 업데이트: 2026년 12월 2일*
 
 *[English](TERMS.md) · [Español](TERMS.es.md) · [Deutsch](TERMS.de.md) · [Français](TERMS.fr.md) · [Italiano](TERMS.it.md) · [Nederlands](TERMS.nl.md) · [Polski](TERMS.pl.md) · [Português](TERMS.pt.md) · [Русский](TERMS.ru.md) · [Українська](TERMS.uk.md) · [简体中文](TERMS.zh-CN.md) · [日本語](TERMS.ja.md) · [한국어](TERMS.ko.md) · [ไทย](TERMS.th.md) · [हिन्दी](TERMS.hi.md) · [Català](TERMS.ca.md) · [Galego](TERMS.gl.md) · [Euskara](TERMS.eu.md)*
 
-**1. 제공자 식별 정보.** Storyteller Mobile 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 Google Play에서 제공합니다. 본 약관에 관한 모든 연락은 jotacomyn@gmail.com 또는 https://github.com/javimentallab/Storyteller-Mobile/issues 를 통해 제공자에게 할 수 있습니다.
+**1. 제공자 식별 정보.** Storyteller Mobile 애플리케이션(이하 “본 앱”)은 calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España에 주소를 둔 Javier Comyn Pérez(이하 “제공자”)가 Google Play, Huawei AppGallery 및 ONE store(이하 통칭하여 “스토어”)에서 제공합니다. 본 약관에 관한 모든 연락은 jotacomyn@gmail.com 또는 https://github.com/javimentallab/Storyteller-Mobile/issues 를 통해 제공자에게 할 수 있습니다.
 
-**2. 목적 및 라이선스.** 본 약관은 Google Play를 통해 배포되는 본 앱의 이용을 규율합니다. 본 앱을 구입하면 이용자에게는 일회성 결제를 통해, 이용자의 기기에서 Google Play가 허용하는 조건에 따라 이용할 수 있는 라이선스가 부여됩니다. 본 앱의 소스 코드는 PolyForm Noncommercial 1.0.0 라이선스에 따라 별도로 배포됩니다. 본 앱을 구입하더라도 그 소스 코드에 대한 권리는 부여되지 않습니다. 본 약관은 Google Play에서 배포되는 버전에만 적용됩니다.
+**2. 목적 및 라이선스.** 본 약관은 스토어를 통해 배포되는 본 앱의 이용을 규율합니다. 본 앱을 구입하면 이용자에게는 일회성 결제를 통해, 이용자의 기기에서 이용자가 본 앱을 구입한 스토어가 허용하는 조건에 따라 이용할 수 있는 라이선스가 부여됩니다. 본 앱의 소스 코드는 PolyForm Noncommercial 1.0.0 라이선스에 따라 별도로 배포됩니다. 본 앱을 구입하더라도 그 소스 코드에 대한 권리는 부여되지 않습니다. 본 약관은 스토어에서 배포되는 버전에만 적용됩니다.
 
 **3. 제3자 서비스.** 본 앱에는 어떠한 모델이나 서비스도 포함되어 있지 않습니다. 낭독, 받아쓰기 또는 번역을 하려면 이용자는 자체 서비스 또는 공개 서비스의 계정이 필요합니다. 이러한 서비스는 자체 약관 및 요금에 따르며, 이용자는 해당 서비스의 공급자와 직접 계약하고 그 이용으로 발생하는 비용을 부담합니다. 제공자는 이러한 서비스를 통제하지 않으며, 해당 서비스는 변경되거나 본 앱과 호환되지 않게 될 수 있습니다.
 
@@ -16,7 +16,7 @@
 
 **6. 신고.** 본 앱의 “콘텐츠 신고” 기능을 통해 이용자는 불쾌하다고 판단하는 생성 콘텐츠 또는 모든 부정 사용을 제공자에게 알릴 수 있습니다.
 
-**7. 환불 및 소비자의 권리.** 구매 및 환불은 Google Play가 자체 정책에 따라 처리합니다. 본 약관의 어떠한 규정도 이용자의 거주 국가의 법령이 소비자인 이용자에게 인정하는 권리(해당하는 경우 디지털 콘텐츠에 대한 법정 보증을 포함합니다)를 제한하지 않습니다.
+**7. 환불 및 소비자의 권리.** 구매 및 환불은 이용자가 본 앱을 구입한 스토어가 자체 정책에 따라 처리합니다. 본 약관의 어떠한 규정도 이용자의 거주 국가의 법령이 소비자인 이용자에게 인정하는 권리(해당하는 경우 디지털 콘텐츠에 대한 법정 보증을 포함합니다)를 제한하지 않습니다.
 
 **8. 책임.** 법률이 허용하는 범위에서, 제공자는 간접 손해 및 이용자가 선택한 제3자 서비스로 인한 손해에 대하여 책임을 지지 않습니다. 제공자는 스페인의 현행 법령, 특히 스페인 민법 제1101조 및 제1902조에 따라 손해배상 책임을 부담합니다.
 

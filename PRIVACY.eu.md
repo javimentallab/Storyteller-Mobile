@@ -6,7 +6,7 @@
 
 ## 1. Tratamenduaren arduraduna eta aplikazio-eremua
 
-Storyteller Mobile aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») argitaratzen du Google Play plataforman, javimentallab garatzaile-izenarekin; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Hornitzailea da 3. eta 7. ataletan aipatzen diren datu pertsonalen tratamenduaren arduraduna, eta Erabiltzailea Hornitzailearekin harremanetan jar daiteke jotacomyn@gmail.com helbidean. Aplikazioak ez du erabiltzaile-konturik, publizitaterik, analisi-tresnarik, akatsen berri emateko sistemarik ezta zerbitzari propiorik ere.
+Storyteller Mobile aplikazioa («Aplikazioa») Javier Comyn Pérezek («Hornitzailea») argitaratzen du Google Play, Huawei AppGallery eta ONE store plataformetan (batera, «Dendak»), javimentallab garatzaile-izenarekin; haren helbidea honako hau da: calle Olivos, número 36, 28670 Villaviciosa de Odón, Madrid, España. Hornitzailea da 3. eta 7. ataletan aipatzen diren datu pertsonalen tratamenduaren arduraduna, eta Erabiltzailea Hornitzailearekin harremanetan jar daiteke jotacomyn@gmail.com helbidean. Aplikazioak ez du erabiltzaile-konturik, publizitaterik, analisi-tresnarik, akatsen berri emateko sistemarik ezta zerbitzari propiorik ere.
 
 ## 2. Gailutik kanpo igortzen diren datuak
 
@@ -45,11 +45,11 @@ Androiden hodeiko babeskopia desgaituta dago Aplikazio honetan. Gailu batzuetan,
 
 ## 6. Baimenak
 
-Android 13tik aurrera, Aplikazioak jakinarazpenen baimena eskatzen dio Erabiltzaileari, eragiketa bakoitzaren aurrerapenaren eta amaieraren berri emateko erabiltzen duena. Aplikazioak erabiltzen dituen gainerako baimenak instalatzean ematen dira, eta Google Playko fitxan ageri dira.
+Android 13tik aurrera, Aplikazioak jakinarazpenen baimena eskatzen dio Erabiltzaileari, eragiketa bakoitzaren aurrerapenaren eta amaieraren berri emateko erabiltzen duena. Aplikazioak erabiltzen dituen gainerako baimenak instalatzean ematen dira, eta Denda bakoitzeko haren fitxan ageri dira.
 
 ## 7. Erosketa-datuak
 
-Aplikazioa Google Play bidez erosten da, eta hark kudeatzen du ordainketa, bere baldintzen eta pribatutasun-politikaren arabera. Hornitzaileak ez ditu jasotzen Erabiltzailearen ordainketa-datuak. Eskaera bakoitzerako, Googlek datu mugatuak ematen dizkio Hornitzaileari, hala nola eskaera-zenbakia, data, zenbatekoa eta eroslearen herrialdea.
+Aplikazioa Dendetako baten bidez erosten da, eta hark kudeatzen du ordainketa, bere baldintzen eta pribatutasun-politikaren arabera. Hornitzaileak ez ditu jasotzen Erabiltzailearen ordainketa-datuak. Eskaera bakoitzerako, dagokion Dendak datu mugatuak ematen dizkio Hornitzaileari, hala nola eskaera-zenbakia, data, zenbatekoa eta eroslearen herrialdea.
 
 Europako Parlamentuaren eta Kontseiluaren 2016ko apirilaren 27ko 2016/679 (EB) Erregelamenduaren (Datuak Babesteko Erregelamendu Orokorra) 13. artikuluak eskatzen duenez, honako informazio hau ematen da:
 
