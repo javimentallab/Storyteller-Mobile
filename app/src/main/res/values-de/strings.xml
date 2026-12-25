@@ -198,4 +198,8 @@
     <string name="err_pkg_damaged">Das geteilte Buch ist beschädigt oder unvollständig, deshalb wurde es nicht geöffnet.</string>
     <string name="err_pkg_too_big">Das geteilte Buch ist zu groß oder fehlerhaft, deshalb wurde es nicht geöffnet.</string>
     <string name="err_pkg_nothing">Dieses Buch hat noch nichts zum Teilen.</string>
+
+    <string name="remove_ads">Werbung entfernen · %1$s</string>
+    <string name="purchase_pending">Zahlung ausstehend. Die Werbung verschwindet, sobald der Store sie bestätigt.</string>
+    <string name="ad_choices">Datenschutz bei Werbung</string>
 </resources>

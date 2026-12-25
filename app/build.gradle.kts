@@ -1,3 +1,4 @@
+import com.android.build.api.variant.BuildConfigField
 import java.util.Properties
 
 plugins {
@@ -14,7 +15,7 @@ android {
         applicationId = "com.javimetallab.storyteller"
         minSdk = 26
         targetSdk = 36
-        versionCode = 8
+        versionCode = 9
         versionName = "1.2.0"
     }
 
@@ -41,6 +42,35 @@ android {
             isMinifyEnabled = true
             isShrinkResources = true
             proguardFiles(getDefaultProguardFile("proguard-android-optimize.txt"), "proguard-rules.pro")
+        }
+    }
+
+    // "libre" is the app of GitHub and F-Droid: no ads, no purchases and none of their
+    // libraries. The others are the free app of each store, with an ad when it is opened
+    // and a purchase that removes it.
+    flavorDimensions += "store"
+    productFlavors {
+        create("libre") {
+            dimension = "store"
+            isDefault = true
+        }
+        create("play") { dimension = "store" }
+        create("onestore") { dimension = "store" }
+        create("huawei") {
+            dimension = "store"
+            proguardFile("src/huawei/rules.pro")
+        }
+    }
+    sourceSets {
+        getByName("play") {
+            java.srcDirs("src/shop/java", "src/admob/java")
+            manifest.srcFile("src/admob/AndroidManifest.xml")
+        }
+        getByName("onestore") {
+            java.srcDirs("src/shop/java", "src/admob/java")
+        }
+        getByName("huawei") {
+            java.srcDirs("src/shop/java")
         }
     }
 
@@ -84,7 +114,39 @@ abstract class NoticeAsset : DefaultTask() {
     }
 }
 
+// The ids of the ads live outside the repo, like the key. Debug builds always use the test
+// ids of Google and Huawei: opening real ads by hand gets an account closed.
+val adIds = rootProject.file("ads.properties")
+    .takeIf { it.exists() }
+    ?.let { file -> Properties().apply { file.inputStream().use(::load) } }
+val testAdIds = Properties().apply {
+    setProperty("admobAppId", "ca-app-pub-3940256099942544~3347511713")
+    setProperty("admobAdUnit", "ca-app-pub-3940256099942544/9257395921")
+    setProperty("huaweiAppId", "0")
+    setProperty("huaweiAdUnit", "teste9ih9j0rc3")
+    setProperty("huaweiIapKey", "")
+}
+fun idsOf(flavor: String?) = when (flavor) {
+    "libre" -> emptyList()
+    "huawei" -> listOf("huaweiAppId", "huaweiAdUnit", "huaweiIapKey")
+    else -> listOf("admobAppId", "admobAdUnit")
+}
+
+// Without its ids a store has no release, so one with test ads cannot be published. And
+// without Huawei's repository (see settings.gradle.kts) there is nothing to build for it.
+androidComponents.beforeVariants { variant ->
+    val release = variant.buildType == "release"
+    val complete = idsOf(variant.flavorName).all { !adIds?.getProperty(it).isNullOrBlank() }
+    val reachable = variant.flavorName != "huawei" || adIds?.getProperty("huaweiRepo") != null
+    if ((release && !complete) || !reachable) variant.enable = false
+}
+
 androidComponents.onVariants { variant ->
+    val ids = (if (variant.buildType == "release") adIds else testAdIds) ?: Properties()
+    val names = idsOf(variant.flavorName)
+    val unit = names.firstOrNull { it.endsWith("AdUnit") }?.let(ids::getProperty).orEmpty()
+    variant.buildConfigFields.put("AD_UNIT", BuildConfigField("String", "\"$unit\"", null))
+    names.forEach { variant.manifestPlaceholders.put(it, ids.getProperty(it)) }
     val task = tasks.register<NoticeAsset>("${variant.name}NoticeAsset") {
         notice.set(rootProject.layout.projectDirectory.file("NOTICE"))
     }
@@ -115,6 +177,22 @@ dependencies {
     implementation(libs.pdfbox.android) {
         exclude(group = "org.bouncycastle")
     }
+
+    // The ad libraries pull in fragment 1.1.0, which lint rejects next to registerForActivityResult.
+    constraints {
+        "playImplementation"(libs.androidx.fragment)
+        "onestoreImplementation"(libs.androidx.fragment)
+        "huaweiImplementation"(libs.androidx.fragment)
+    }
+    "playImplementation"(libs.admob)
+    "playImplementation"(libs.ump)
+    "playImplementation"(libs.play.billing)
+    "onestoreImplementation"(libs.admob)
+    "onestoreImplementation"(libs.ump)
+    "onestoreImplementation"(libs.onestore.iap)
+    "huaweiImplementation"(libs.petal.ads)
+    "huaweiImplementation"(libs.petal.consent)
+    "huaweiImplementation"(libs.huawei.iap)
 
     testImplementation(libs.junit)
     testImplementation(libs.json.test)

@@ -202,4 +202,8 @@
     <string name="err_pkg_damaged">Присланная книга повреждена или неполная, поэтому она не открыта.</string>
     <string name="err_pkg_too_big">Присланная книга слишком большая или собрана неправильно, поэтому она не открыта.</string>
     <string name="err_pkg_nothing">В этой книге пока нечем поделиться.</string>
+
+    <string name="remove_ads">Убрать рекламу · %1$s</string>
+    <string name="purchase_pending">Платёж обрабатывается. Реклама исчезнет, когда магазин его подтвердит.</string>
+    <string name="ad_choices">Конфиденциальность рекламы</string>
 </resources>

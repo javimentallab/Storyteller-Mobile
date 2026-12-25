@@ -74,12 +74,17 @@ you send it, and a paid service charges for it: the app tells you how much text 
 Access keys are stored encrypted with the Android Keystore. The app warns you when a text would travel
 without encryption beyond your home network, and it doesn't send your key there. A book you share goes only
 through the app you choose, and never carries your access keys, server addresses or voice recordings.
+The app-store version also connects to Google, Huawei or ONE store for the ad and the purchase that removes it;
+your books, audio and access keys don't go to them.
 More in the [privacy policy](PRIVACY.md) and the [terms of use](TERMS.md).
 
 ## Install
 
 Download the APK from the [latest release](https://github.com/javimentallab/Storyteller-Mobile/releases/latest).
 It needs Android 8.0 or later. To build it yourself, see [CONTRIBUTING](CONTRIBUTING.md).
+
+Google Play, Huawei AppGallery and ONE store have a free version that shows an ad when you open it. A one-off
+payment of € 0.99 removes the ad for good. The APK on GitHub has no ads or purchases.
 
 On Android 15 the system limits this kind of background work to 6 hours a day. When that happens, the app stops
 and saves, and you can resume it later.

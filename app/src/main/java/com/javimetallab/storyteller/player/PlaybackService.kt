@@ -55,6 +55,11 @@ class PlaybackService : MediaSessionService() {
             .setWakeMode(C.WAKE_MODE_LOCAL)
             .build()
         player.addListener(object : Player.Listener {
+            override fun onEvents(player: Player, events: Player.Events) {
+                playing = player.playWhenReady &&
+                    (player.playbackState == Player.STATE_READY || player.playbackState == Player.STATE_BUFFERING)
+            }
+
             override fun onIsPlayingChanged(isPlaying: Boolean) {
                 handler.removeCallbacks(saveTick)
                 if (isPlaying) handler.postDelayed(saveTick, SAVE_EVERY_MS) else saveBookmark()
@@ -139,10 +144,15 @@ class PlaybackService : MediaSessionService() {
         session?.release()
         session = null
         player.release()
+        playing = false
         super.onDestroy()
     }
 
     companion object {
+        /** A book is being heard, or about to go on after a short cut. Main thread only. */
+        var playing = false
+            private set
+
         const val CMD_PAUSE_AT_END = "storyteller.pause_at_end"
         const val ARG_ON = "on"
         private const val SAVE_EVERY_MS = 5_000L

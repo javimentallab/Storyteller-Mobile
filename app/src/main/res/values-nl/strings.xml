@@ -198,4 +198,8 @@
     <string name="err_pkg_damaged">Het gedeelde boek is beschadigd of onvolledig, dus het is niet geopend.</string>
     <string name="err_pkg_too_big">Het gedeelde boek is te groot of slecht gemaakt, dus het is niet geopend.</string>
     <string name="err_pkg_nothing">Dit boek heeft nog niets om te delen.</string>
+
+    <string name="remove_ads">Advertenties verwijderen · %1$s</string>
+    <string name="purchase_pending">Betaling in behandeling. De advertenties verdwijnen zodra de winkel die bevestigt.</string>
+    <string name="ad_choices">Privacy bij advertenties</string>
 </resources>

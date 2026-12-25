@@ -197,4 +197,8 @@
     <string name="err_pkg_damaged">O libro compartido está danado ou incompleto, así que non o abrín.</string>
     <string name="err_pkg_too_big">O libro compartido é grande de máis ou está mal feito, así que non o abrín.</string>
     <string name="err_pkg_nothing">Este libro aínda non ten nada que compartir.</string>
+
+    <string name="remove_ads">Quitar anuncios · %1$s</string>
+    <string name="purchase_pending">Pagamento pendente. Os anuncios desaparecerán cando a tenda o confirme.</string>
+    <string name="ad_choices">Privacidade dos anuncios</string>
 </resources>

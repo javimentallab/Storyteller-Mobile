@@ -196,4 +196,8 @@
     <string name="err_pkg_damaged">공유받은 책이 손상되었거나 불완전해서 열지 않았습니다.</string>
     <string name="err_pkg_too_big">공유받은 책이 너무 크거나 잘못 만들어져서 열지 않았습니다.</string>
     <string name="err_pkg_nothing">이 책에는 아직 공유할 것이 없습니다.</string>
+
+    <string name="remove_ads">광고 제거 · %1$s</string>
+    <string name="purchase_pending">결제 대기 중입니다. 스토어에서 확인되면 광고가 사라집니다.</string>
+    <string name="ad_choices">광고 개인정보 설정</string>
 </resources>

@@ -111,6 +111,7 @@ private fun LibraryMenu(vm: AppViewModel) {
             Icon(Icons.Filled.MoreVert, stringResource(R.string.more_options), tint = Muted)
         }
         DropdownMenu(expanded = open, onDismissRequest = { open = false }) {
+            ShopMenuItems(onClick = { open = false })
             DropdownMenuItem(
                 text = { Text(stringResource(R.string.report_content)) },
                 onClick = {

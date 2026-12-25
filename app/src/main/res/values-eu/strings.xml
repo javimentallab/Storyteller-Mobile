@@ -197,4 +197,8 @@
     <string name="err_pkg_damaged">Partekatutako liburua hondatuta edo osatu gabe dago; beraz, ez dut ireki.</string>
     <string name="err_pkg_too_big">Partekatutako liburua handiegia da edo gaizki eginda dago; beraz, ez dut ireki.</string>
     <string name="err_pkg_nothing">Liburu honek ez du oraindik partekatzeko ezer.</string>
+
+    <string name="remove_ads">Kendu iragarkiak · %1$s</string>
+    <string name="purchase_pending">Ordainketa zain. Iragarkiak desagertuko dira dendak berresten duenean.</string>
+    <string name="ad_choices">Iragarkien pribatutasuna</string>
 </resources>

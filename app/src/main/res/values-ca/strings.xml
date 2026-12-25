@@ -197,4 +197,8 @@
     <string name="err_pkg_damaged">El llibre compartit està malmès o incomplet, així que no l\'he obert.</string>
     <string name="err_pkg_too_big">El llibre compartit és massa gran o està mal fet, així que no l\'he obert.</string>
     <string name="err_pkg_nothing">Aquest llibre encara no té res per compartir.</string>
+
+    <string name="remove_ads">Treure els anuncis · %1$s</string>
+    <string name="purchase_pending">Pagament pendent. Els anuncis desapareixeran quan la botiga el confirmi.</string>
+    <string name="ad_choices">Privadesa dels anuncis</string>
 </resources>

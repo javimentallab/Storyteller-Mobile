@@ -202,4 +202,8 @@
     <string name="err_pkg_damaged">Udostępniona książka jest uszkodzona lub niepełna, więc nie została otwarta.</string>
     <string name="err_pkg_too_big">Udostępniona książka jest za duża lub źle zrobiona, więc nie została otwarta.</string>
     <string name="err_pkg_nothing">Ta książka nie ma jeszcze nic do udostępnienia.</string>
+
+    <string name="remove_ads">Usuń reklamy · %1$s</string>
+    <string name="purchase_pending">Płatność w toku. Reklamy znikną, gdy sklep ją potwierdzi.</string>
+    <string name="ad_choices">Prywatność reklam</string>
 </resources>

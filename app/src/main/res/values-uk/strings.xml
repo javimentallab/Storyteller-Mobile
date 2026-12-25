@@ -202,4 +202,8 @@
     <string name="err_pkg_damaged">Надіслана книга пошкоджена або неповна, тому її не відкрито.</string>
     <string name="err_pkg_too_big">Надіслана книга завелика або зібрана неправильно, тому її не відкрито.</string>
     <string name="err_pkg_nothing">У цій книзі поки нічим поділитися.</string>
+
+    <string name="remove_ads">Прибрати рекламу · %1$s</string>
+    <string name="purchase_pending">Платіж обробляється. Реклама зникне, коли магазин його підтвердить.</string>
+    <string name="ad_choices">Конфіденційність реклами</string>
 </resources>

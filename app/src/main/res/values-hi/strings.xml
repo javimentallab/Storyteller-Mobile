@@ -198,4 +198,8 @@
     <string name="err_pkg_damaged">साझा की गई किताब ख़राब या अधूरी है, इसलिए नहीं खोली गई।</string>
     <string name="err_pkg_too_big">साझा की गई किताब बहुत बड़ी है या ठीक से नहीं बनी, इसलिए नहीं खोली गई।</string>
     <string name="err_pkg_nothing">इस किताब में अभी साझा करने को कुछ नहीं है।</string>
+
+    <string name="remove_ads">विज्ञापन हटाएँ · %1$s</string>
+    <string name="purchase_pending">भुगतान लंबित है। स्टोर की पुष्टि के बाद विज्ञापन हट जाएँगे।</string>
+    <string name="ad_choices">विज्ञापन गोपनीयता विकल्प</string>
 </resources>

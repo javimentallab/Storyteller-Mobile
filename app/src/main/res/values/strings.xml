@@ -199,4 +199,9 @@
     <string name="err_pkg_damaged">The shared book is damaged or incomplete, so it wasn\'t opened.</string>
     <string name="err_pkg_too_big">The shared book is too big or badly made, so it wasn\'t opened.</string>
     <string name="err_pkg_nothing">This book has nothing to share yet.</string>
+
+    <!-- The purchase that removes the ads, only in the builds for the stores -->
+    <string name="remove_ads">Remove ads · %1$s</string>
+    <string name="purchase_pending">Payment pending. The ads will go away when the store confirms it.</string>
+    <string name="ad_choices">Ad privacy choices</string>
 </resources>

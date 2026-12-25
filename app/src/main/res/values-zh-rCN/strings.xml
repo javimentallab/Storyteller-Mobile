@@ -196,4 +196,8 @@
     <string name="err_pkg_damaged">分享的书已损坏或不完整，所以没有打开。</string>
     <string name="err_pkg_too_big">分享的书太大或格式不对，所以没有打开。</string>
     <string name="err_pkg_nothing">这本书还没有可分享的内容。</string>
+
+    <string name="remove_ads">移除广告 · %1$s</string>
+    <string name="purchase_pending">付款处理中。商店确认后广告将消失。</string>
+    <string name="ad_choices">广告隐私选项</string>
 </resources>

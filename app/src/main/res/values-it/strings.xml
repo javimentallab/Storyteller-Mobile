@@ -198,4 +198,8 @@
     <string name="err_pkg_damaged">Il libro condiviso è danneggiato o incompleto, quindi non l\'ho aperto.</string>
     <string name="err_pkg_too_big">Il libro condiviso è troppo grande o fatto male, quindi non l\'ho aperto.</string>
     <string name="err_pkg_nothing">Questo libro non ha ancora niente da condividere.</string>
+
+    <string name="remove_ads">Rimuovi annunci · %1$s</string>
+    <string name="purchase_pending">Pagamento in sospeso. Gli annunci spariranno quando lo store lo confermerà.</string>
+    <string name="ad_choices">Privacy degli annunci</string>
 </resources>

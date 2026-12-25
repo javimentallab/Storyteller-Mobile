@@ -74,13 +74,18 @@ Tu texto y tu audio van a los servicios que elijas y a nada más. Quien lleva un
 mandas, y uno de pago lo cobra: la app te dice cuánto texto enviará antes de narrar. Las claves de acceso se
 guardan cifradas con el Keystore de Android. La app avisa cuando un texto viajaría sin cifrar más
 allá de tu red de casa, y ahí no envía tu clave. Un libro que compartes va solo por la app que elijas, y nunca
-lleva tus claves de acceso, las direcciones de tus servidores ni grabaciones de tu voz. Más en la
+lleva tus claves de acceso, las direcciones de tus servidores ni grabaciones de tu voz. La versión de las
+tiendas se conecta además a Google, Huawei u ONE store para el anuncio y la compra que lo quita; tus libros, tu
+audio y tus claves de acceso no van a ellos. Más en la
 [política de privacidad](PRIVACY.es.md) y en las [condiciones de uso](TERMS.es.md).
 
 ## Instalar
 
 Descarga el APK de la [última versión](https://github.com/javimentallab/Storyteller-Mobile/releases/latest).
 Necesita Android 8.0 o posterior. Para compilarla tú, consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés.
+
+Google Play, Huawei AppGallery y ONE store tienen una versión gratuita que muestra un anuncio al abrirla. Un
+pago único de 0,99 € lo quita para siempre. El APK de GitHub no lleva anuncios ni compras.
 
 En Android 15 el sistema limita este tipo de trabajo en segundo plano a 6 horas al día. Cuando pasa, la app se
 detiene y guarda, y luego puedes reanudarla.

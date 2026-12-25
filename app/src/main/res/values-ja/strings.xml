@@ -196,4 +196,8 @@
     <string name="err_pkg_damaged">共有された本が壊れているか不完全なので、開きませんでした。</string>
     <string name="err_pkg_too_big">共有された本が大きすぎるか正しく作られていないので、開きませんでした。</string>
     <string name="err_pkg_nothing">この本にはまだ共有できるものがありません。</string>
+
+    <string name="remove_ads">広告を削除 · %1$s</string>
+    <string name="purchase_pending">お支払いの処理中です。ストアで確認されると広告が消えます。</string>
+    <string name="ad_choices">広告のプライバシー設定</string>
 </resources>

@@ -198,4 +198,8 @@
     <string name="err_pkg_damaged">Le livre partagé est endommagé ou incomplet : il n\'a pas été ouvert.</string>
     <string name="err_pkg_too_big">Le livre partagé est trop volumineux ou mal formé : il n\'a pas été ouvert.</string>
     <string name="err_pkg_nothing">Ce livre n\'a encore rien à partager.</string>
+
+    <string name="remove_ads">Supprimer les pubs · %1$s</string>
+    <string name="purchase_pending">Paiement en attente. Les publicités disparaîtront quand la boutique l’aura confirmé.</string>
+    <string name="ad_choices">Confidentialité des publicités</string>
 </resources>

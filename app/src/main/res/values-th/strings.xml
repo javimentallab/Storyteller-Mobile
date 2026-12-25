@@ -196,4 +196,8 @@
     <string name="err_pkg_damaged">หนังสือที่แชร์มาเสียหายหรือไม่ครบ จึงไม่ได้เปิด</string>
     <string name="err_pkg_too_big">หนังสือที่แชร์มาใหญ่เกินไปหรือสร้างไม่ถูกต้อง จึงไม่ได้เปิด</string>
     <string name="err_pkg_nothing">หนังสือเล่มนี้ยังไม่มีอะไรให้แชร์</string>
+
+    <string name="remove_ads">ลบโฆษณา · %1$s</string>
+    <string name="purchase_pending">รอการชำระเงิน โฆษณาจะหายไปเมื่อร้านค้ายืนยันแล้ว</string>
+    <string name="ad_choices">ความเป็นส่วนตัวของโฆษณา</string>
 </resources>

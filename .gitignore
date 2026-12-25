@@ -21,6 +21,9 @@ local.properties
 # Release signing paths and passwords
 keystore.properties
 
+# AdMob ids of the builds for the stores
+ads.properties
+
 # Python
 __pycache__/
 
