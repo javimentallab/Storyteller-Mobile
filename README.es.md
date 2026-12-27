@@ -84,8 +84,9 @@ audio y tus claves de acceso no van a ellos. Más en la
 Descarga el APK de la [última versión](https://github.com/javimentallab/Storyteller-Mobile/releases/latest).
 Necesita Android 8.0 o posterior. Para compilarla tú, consulta [CONTRIBUTING](CONTRIBUTING.md), en inglés.
 
-Google Play, Huawei AppGallery y ONE store tienen una versión gratuita que muestra un anuncio al abrirla. Un
-pago único de 0,99 € lo quita para siempre. El APK de GitHub no lleva anuncios ni compras.
+Google Play tiene una versión gratuita que muestra un anuncio al abrirla. Un pago único de 0,99 €
+lo quita para siempre. En Huawei AppGallery y ONE store, próximamente.
+El APK de GitHub no lleva anuncios ni compras.
 
 En Android 15 el sistema limita este tipo de trabajo en segundo plano a 6 horas al día. Cuando pasa, la app se
 detiene y guarda, y luego puedes reanudarla.

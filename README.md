@@ -83,8 +83,9 @@ More in the [privacy policy](PRIVACY.md) and the [terms of use](TERMS.md).
 Download the APK from the [latest release](https://github.com/javimentallab/Storyteller-Mobile/releases/latest).
 It needs Android 8.0 or later. To build it yourself, see [CONTRIBUTING](CONTRIBUTING.md).
 
-Google Play, Huawei AppGallery and ONE store have a free version that shows an ad when you open it. A one-off
-payment of € 0.99 removes the ad for good. The APK on GitHub has no ads or purchases.
+Google Play has a free version that shows an ad when you open it. A one-off payment of € 0.99
+removes the ad for good. Huawei AppGallery and ONE store: on their way.
+The APK on GitHub has no ads or purchases.
 
 On Android 15 the system limits this kind of background work to 6 hours a day. When that happens, the app stops
 and saves, and you can resume it later.
