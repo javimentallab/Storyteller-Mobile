@@ -45,7 +45,7 @@ petal-consent = { group = "com.huawei.hms", name = "ads-consent", version.ref = 
 huawei-iap = { group = "com.huawei.hms", name = "iap", version.ref = "huaweiIap" }
 
 junit = { group = "junit", name = "junit", version = "4.13.2" }
-json-test = { group = "org.json", name = "json", version = "20240303" }
+json-test = { group = "org.json", name = "json", version = "20260719" }
 
 [plugins]
 android-application = { id = "com.android.application", version.ref = "agp" }
